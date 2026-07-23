@@ -1,0 +1,1001 @@
+OrderID,OrderDate,CustomerID,CustomerName,Gender,Age,Region,City,ProductCategory,ProductName,Quantity,UnitPrice,DiscountPercent,TotalAmount,PaymentMethod,ShippingCost,DeliveryDays,CustomerSatisfaction,ReturnStatus
+ORD00475,2024-01-01,CUST0041,Vivaan Sharma,Female,62,South,Hyderabad,Home & Kitchen,Bed Sheet Set,2,4831.58,10,8696.84,Debit Card,0.0,9,4,No
+ORD00732,2024-01-01,CUST0380,Aarav Verma,Female,18,Central,Nagpur,Beauty,Perfume,5,926.19,10,4167.86,Credit Card,0.0,8,3,No
+ORD00844,2024-01-01,CUST0124,Rohan Nair,Male,60,East,Kolkata,Home & Kitchen,Air Fryer,2,502.79,5,955.3,UPI,82.98,4,5,No
+ORD00558,2024-01-01,CUST0119,Kavya Verma,Male,58,West,Mumbai,Home & Kitchen,Non-stick Pan,4,3906.97,25,11720.91,UPI,0.0,1,3,Yes
+ORD00055,2024-01-02,CUST0012,Vivaan Patel,Female,36,Central,Raipur,Grocery,Snacks Combo,5,355.24,10,1598.58,Credit Card,0.0,6,4,No
+ORD00192,2024-01-02,CUST0107,Meera Nair,Female,23,East,Patna,Sports,Yoga Mat,5,1364.39,10,6139.76,Debit Card,0.0,2,4,No
+ORD00153,2024-01-02,CUST0158,Diya Patel,Male,53,South,Hyderabad,Sports,Yoga Mat,4,3358.65,0,13434.6,Credit Card,0.0,7,4,No
+ORD00659,2024-01-03,CUST0080,Ananya Das,Female,20,South,Chennai,Books,Comic Book,2,700.02,10,1260.04,Net Banking,0.0,5,5,No
+ORD00715,2024-01-04,CUST0217,Karan Verma,Female,23,West,Ahmedabad,Beauty,Perfume,1,632.62,15,537.73,Credit Card,107.96,8,3,No
+ORD00972,2024-01-04,CUST0109,Kavya Patel,Female,20,Central,Nagpur,Toys,Puzzle Set,5,211.56,25,793.35,Credit Card,100.11,8,5,No
+ORD00762,2024-01-05,CUST0147,Rohan Mehta,Male,34,Central,Bhopal,Books,Cookbook,2,572.02,20,915.23,UPI,51.02,2,4,No
+ORD00306,2024-01-05,CUST0158,Rohan Reddy,Female,41,South,Chennai,Beauty,Shampoo,5,1490.82,0,7454.1,Cash on Delivery,0.0,6,1,No
+ORD00531,2024-01-05,CUST0208,Aditya Verma,Male,48,East,Kolkata,Beauty,Face Wash,4,2380.34,15,8093.16,Net Banking,0.0,2,4,No
+ORD00622,2024-01-05,CUST0240,Aman Patel,Female,53,West,Mumbai,Clothing,Kurta,1,810.35,5,769.83,UPI,68.94,1,4,No
+ORD00101,2024-01-05,CUST0108,Aarav Verma,Male,50,Central,Bhopal,Books,Fiction Novel,2,372.05,0,744.1,Net Banking,117.99,1,5,No
+ORD00711,2024-01-06,CUST0216,Zoya Mehta,Female,35,North,Lucknow,Home & Kitchen,Mixer Grinder,4,4060.71,5,15430.7,Debit Card,0.0,7,4,No
+ORD00658,2024-01-07,CUST0270,Zoya Das,Male,45,North,Delhi,Home & Kitchen,Bed Sheet Set,4,5699.08,5,21656.5,UPI,0.0,1,4,Yes
+ORD00935,2024-01-07,CUST0049,Priya Nair,Female,49,Central,Bhopal,Clothing,Kurta,1,2382.07,20,1905.66,Credit Card,0.0,6,4,No
+ORD00645,2024-01-08,CUST0028,Sara Reddy,Male,23,West,Ahmedabad,Grocery,Spice Set,1,117.84,10,106.06,UPI,52.97,10,5,No
+ORD00512,2024-01-08,CUST0262,Meera Reddy,Male,57,West,Mumbai,Home & Kitchen,Air Fryer,3,2680.17,0,8040.51,UPI,0.0,9,4,No
+ORD00914,2024-01-08,CUST0072,Neha Sharma,Male,61,South,Hyderabad,Home & Kitchen,Non-stick Pan,1,3901.18,5,3706.12,Credit Card,0.0,5,3,No
+ORD00433,2024-01-09,CUST0387,Neha Sharma,Female,35,North,Lucknow,Clothing,Jeans,3,2338.68,5,6665.24,Debit Card,0.0,1,4,No
+ORD00198,2024-01-09,CUST0376,Rohan Mehta,Female,54,South,Bengaluru,Clothing,Sneakers,3,491.77,0,1475.31,UPI,0.0,3,1,No
+ORD00528,2024-01-10,CUST0383,Zoya Singh,Male,35,South,Bengaluru,Electronics,Bluetooth Speaker,5,14087.81,5,66917.1,Credit Card,0.0,10,4,No
+ORD00738,2024-01-10,CUST0157,Kavya Gupta,Male,51,West,Ahmedabad,Electronics,Laptop,4,17627.57,15,59933.74,Net Banking,0.0,6,4,No
+ORD00816,2024-01-11,CUST0265,Karan Singh,Female,40,North,Lucknow,Electronics,Smartwatch,2,14228.82,0,28457.64,UPI,0.0,10,5,No
+ORD00372,2024-01-12,CUST0226,Riya Iyer,Male,30,South,Hyderabad,Electronics,Smartphone,4,1882.98,0,7531.92,Net Banking,0.0,2,5,No
+ORD00507,2024-01-12,CUST0360,Aditya Iyer,Male,36,West,Ahmedabad,Clothing,Kurta,4,2154.7,0,8618.8,Credit Card,0.0,7,4,No
+ORD00741,2024-01-13,CUST0005,Neha Verma,Female,46,West,Mumbai,Toys,Remote Car,2,858.22,5,1630.62,Debit Card,0.0,8,4,No
+ORD00042,2024-01-14,CUST0172,Priya Reddy,Male,56,South,Hyderabad,Sports,Dumbbells,5,5255.35,0,26276.75,Credit Card,0.0,4,4,Yes
+ORD00107,2024-01-15,CUST0171,Diya Sharma,Male,45,South,Chennai,Home & Kitchen,Bed Sheet Set,3,5516.04,5,15720.71,UPI,0.0,8,3,Yes
+ORD00664,2024-01-15,CUST0361,Sara Nair,Female,38,East,Bhubaneswar,Beauty,Face Wash,1,1336.17,20,1068.94,Net Banking,0.0,5,2,No
+ORD00786,2024-01-15,CUST0102,Meera Das,Female,60,Central,Bhopal,Sports,Dumbbells,3,2832.68,0,8498.04,Credit Card,0.0,8,2,Yes
+ORD00076,2024-01-15,CUST0266,Aman Reddy,Male,60,South,Bengaluru,Sports,Football,4,813.98,0,3255.92,Credit Card,0.0,4,5,No
+ORD00804,2024-01-15,CUST0199,Isha Gupta,Male,35,Central,Nagpur,Electronics,Smartphone,1,18792.76,5,17853.12,Cash on Delivery,0.0,4,4,No
+ORD00357,2024-01-16,CUST0285,Aditya Iyer,Male,47,South,Hyderabad,Electronics,Wireless Earbuds,2,1824.49,10,3284.08,UPI,0.0,1,2,No
+ORD00983,2024-01-17,CUST0070,Aman Reddy,Other,48,East,Kolkata,Electronics,Smartwatch,3,2207.66,5,6291.83,Net Banking,0.0,9,4,No
+ORD00247,2024-01-17,CUST0038,Aman Mehta,Male,48,West,Pune,Electronics,Bluetooth Speaker,2,10598.84,0,21197.68,UPI,0.0,8,4,No
+ORD00895,2024-01-18,CUST0173,Aarav Verma,Male,23,South,Bengaluru,Clothing,Sneakers,4,1655.76,15,5629.58,Debit Card,0.0,8,5,Yes
+ORD00270,2024-01-18,CUST0040,Sara Das,Male,27,West,Pune,Electronics,Smartphone,5,9719.21,5,46166.25,UPI,0.0,4,4,No
+ORD00894,2024-01-19,CUST0376,Kavya Reddy,Male,46,East,Patna,Electronics,Smartwatch,2,5910.02,0,11820.04,UPI,0.0,8,5,No
+ORD00403,2024-01-19,CUST0058,Isha Das,Male,33,Central,Raipur,Books,Comic Book,4,806.79,20,2581.73,Debit Card,0.0,2,4,No
+ORD00287,2024-01-20,CUST0045,Karan Mehta,Female,21,South,Hyderabad,Beauty,Face Wash,4,1158.91,10,4172.08,UPI,0.0,2,4,No
+ORD00037,2024-01-21,CUST0039,Meera Nair,Female,30,North,Delhi,Grocery,Tea Pack,1,520.97,15,442.82,Net Banking,92.09,2,3,No
+ORD00006,2024-01-21,CUST0232,Karan Patel,Male,22,West,Pune,Home & Kitchen,Table Lamp,4,5682.8,0,22731.2,Debit Card,0.0,4,4,No
+ORD00231,2024-01-22,CUST0105,Ananya Verma,Female,48,West,Ahmedabad,Electronics,Bluetooth Speaker,3,10309.41,0,30928.23,Credit Card,0.0,4,2,No
+ORD00026,2024-01-22,CUST0154,Aman Verma,Male,62,East,Kolkata,Toys,Action Figure,2,1512.96,5,2874.62,Credit Card,0.0,10,4,No
+ORD00774,2024-01-23,CUST0161,Aditya Iyer,Male,22,South,Chennai,Grocery,Snacks Combo,4,325.61,0,1302.44,Net Banking,0.0,2,5,No
+ORD00349,2024-01-23,CUST0193,Aarav Iyer,Male,51,South,Chennai,Clothing,Jacket,1,2186.32,5,2077.0,Credit Card,0.0,5,1,No
+ORD00551,2024-01-23,CUST0147,Rahul Iyer,Female,46,Central,Raipur,Beauty,Face Wash,5,1268.38,0,6341.9,Debit Card,0.0,6,3,No
+ORD00819,2024-01-23,CUST0282,Kabir Reddy,Male,30,North,Chandigarh,Toys,Board Game,5,792.84,20,3171.36,UPI,0.0,2,5,No
+ORD00678,2024-01-25,CUST0204,Meera Reddy,Male,52,East,Bhubaneswar,Beauty,Sunscreen,2,390.63,15,664.07,Debit Card,103.03,9,5,No
+ORD00864,2024-01-25,CUST0291,Neha Gupta,Female,39,East,Patna,Home & Kitchen,Non-stick Pan,5,5953.37,15,25301.82,Net Banking,0.0,3,5,No
+ORD00418,2024-01-25,CUST0145,Zoya Gupta,Male,57,Central,Raipur,Beauty,Sunscreen,2,972.17,0,1944.34,UPI,0.0,10,4,No
+ORD00721,2024-01-26,CUST0184,Sara Reddy,Female,20,East,Bhubaneswar,Beauty,Shampoo,5,2459.32,5,11681.77,Credit Card,0.0,5,5,No
+ORD00643,2024-01-26,CUST0379,Aarav Das,Male,53,West,Pune,Beauty,Face Wash,2,1640.47,5,3116.89,Net Banking,0.0,7,4,Yes
+ORD00987,2024-01-27,CUST0316,Arjun Iyer,Male,58,Central,Raipur,Electronics,Wireless Earbuds,5,11033.61,5,52409.65,Debit Card,0.0,1,4,No
+ORD00237,2024-01-27,CUST0226,Ishaan Reddy,Male,46,West,Mumbai,Books,Biography,5,333.46,25,1250.47,UPI,0.0,2,5,No
+ORD00092,2024-01-28,CUST0215,Karan Singh,Female,62,West,Pune,Grocery,Spice Set,1,860.09,10,774.08,Credit Card,83.03,6,3,No
+ORD00121,2024-01-28,CUST0311,Priya Gupta,Male,55,East,Bhubaneswar,Electronics,Laptop,5,6933.66,10,31201.47,Net Banking,0.0,4,5,No
+ORD00651,2024-01-28,CUST0301,Riya Reddy,Female,42,Central,Bhopal,Sports,Football,1,2872.85,20,2298.28,Debit Card,0.0,3,3,No
+ORD00667,2024-01-28,CUST0276,Arjun Verma,Female,25,East,Patna,Toys,Board Game,4,2115.39,0,8461.56,Debit Card,0.0,9,4,No
+ORD00445,2024-01-29,CUST0166,Sara Sharma,Female,64,Central,Nagpur,Electronics,Bluetooth Speaker,4,8316.54,5,31602.85,Net Banking,0.0,1,2,No
+ORD00835,2024-01-29,CUST0326,Rahul Patel,Male,35,North,Chandigarh,Grocery,Tea Pack,4,288.5,0,1154.0,Credit Card,0.0,2,4,No
+ORD00998,2024-01-29,CUST0300,Riya Gupta,Male,53,East,Kolkata,Grocery,Cooking Oil 1L,2,174.38,0,348.76,Credit Card,76.59,8,5,No
+ORD00974,2024-01-29,CUST0232,Neha Das,Male,46,North,Chandigarh,Electronics,Smartphone,3,5579.17,15,14226.88,Credit Card,0.0,7,4,No
+ORD00886,2024-02-01,CUST0298,Aman Iyer,Male,39,South,Chennai,Electronics,Smartwatch,5,15692.7,0,78463.5,UPI,0.0,6,3,No
+ORD00227,2024-02-02,CUST0398,Neha Reddy,Female,55,North,Chandigarh,Beauty,Sunscreen,5,2239.46,0,11197.3,UPI,0.0,2,4,No
+ORD00095,2024-02-02,CUST0372,Diya Gupta,Male,60,East,Kolkata,Toys,Remote Car,5,2081.36,0,10406.8,Net Banking,0.0,6,4,No
+ORD00982,2024-02-03,CUST0379,Diya Iyer,Female,49,North,Chandigarh,Sports,Cricket Bat,3,984.76,5,2806.57,Cash on Delivery,0.0,10,3,No
+ORD00563,2024-02-03,CUST0300,Arjun Sharma,Male,47,East,Patna,Books,Fiction Novel,5,435.15,0,2175.75,Debit Card,0.0,6,4,No
+ORD00688,2024-02-03,CUST0108,Karan Patel,Male,24,West,Pune,Home & Kitchen,Non-stick Pan,2,3466.63,25,5199.94,Credit Card,0.0,8,4,Yes
+ORD00376,2024-02-04,CUST0397,Kabir Singh,Female,52,Central,Raipur,Toys,Puzzle Set,1,865.11,5,821.85,Credit Card,40.73,5,3,No
+ORD00051,2024-02-04,CUST0330,Kavya Iyer,Male,28,North,Delhi,Beauty,Lipstick,4,863.12,0,3452.48,Debit Card,0.0,5,5,No
+ORD00116,2024-02-05,CUST0210,Neha Reddy,Male,63,North,Delhi,Beauty,Shampoo,2,1511.91,15,2570.25,Debit Card,0.0,3,5,No
+ORD00286,2024-02-05,CUST0363,Neha Singh,Male,64,Central,Nagpur,Toys,Remote Car,2,213.27,15,362.56,Credit Card,39.52,2,4,No
+ORD00394,2024-02-06,CUST0092,Diya Verma,Male,50,North,Chandigarh,Clothing,Sneakers,2,2514.79,0,5029.58,Debit Card,0.0,9,5,Yes
+ORD00256,2024-02-06,CUST0284,Kavya Das,Female,49,North,Lucknow,Toys,Board Game,5,1451.61,5,6895.15,Net Banking,0.0,1,1,Yes
+ORD00196,2024-02-06,CUST0241,Ananya Iyer,Female,39,South,Bengaluru,Books,Comic Book,5,609.12,0,3045.6,UPI,0.0,10,3,No
+ORD00232,2024-02-07,CUST0323,Aditya Sharma,Female,28,Central,Raipur,Home & Kitchen,Air Fryer,1,5785.87,15,4917.99,UPI,0.0,7,4,No
+ORD00466,2024-02-08,CUST0301,Vivaan Gupta,Female,45,North,Delhi,Clothing,Jeans,4,2154.27,10,7755.37,UPI,0.0,9,5,No
+ORD00780,2024-02-08,CUST0245,Karan Reddy,Female,57,East,Kolkata,Electronics,Wireless Earbuds,1,4669.9,0,4669.9,Net Banking,0.0,3,5,No
+ORD00423,2024-02-08,CUST0027,Kabir Nair,Female,23,West,Pune,Electronics,Bluetooth Speaker,3,20281.43,5,57802.08,UPI,0.0,5,2,No
+ORD00668,2024-02-08,CUST0264,Isha Patel,Male,37,North,Delhi,Clothing,Jeans,1,495.13,25,371.35,Credit Card,52.38,3,4,No
+ORD00280,2024-02-08,CUST0353,Vivaan Gupta,Female,46,East,Kolkata,Clothing,T-Shirt,2,505.47,0,1010.94,UPI,0.0,3,1,No
+ORD00708,2024-02-09,CUST0276,Aditya Das,Male,34,South,Bengaluru,Beauty,Lipstick,4,1965.37,0,7861.48,Net Banking,0.0,2,5,No
+ORD00091,2024-02-10,CUST0315,Neha Reddy,Female,40,North,Delhi,Beauty,Face Wash,1,176.77,20,141.42,Debit Card,65.26,9,3,Yes
+ORD00519,2024-02-10,CUST0264,Ishaan Reddy,Female,23,South,Bengaluru,Home & Kitchen,Non-stick Pan,5,4622.05,0,23110.25,Credit Card,0.0,4,5,No
+ORD00981,2024-02-10,CUST0353,Sara Nair,Male,20,East,Patna,Home & Kitchen,Mixer Grinder,3,3754.96,20,9011.9,Net Banking,0.0,10,5,No
+ORD00074,2024-02-10,CUST0047,Karan Iyer,Other,63,South,Chennai,Home & Kitchen,Mixer Grinder,2,4523.17,0,9046.34,UPI,0.0,10,4,No
+ORD00425,2024-02-11,CUST0050,Zoya Nair,Female,40,South,Bengaluru,Beauty,Lipstick,5,1674.06,15,7114.75,Debit Card,0.0,10,1,Yes
+ORD00979,2024-02-11,CUST0073,Aman Patel,Female,40,South,Bengaluru,Electronics,Wireless Earbuds,3,7173.4,10,19368.18,Debit Card,0.0,2,5,No
+ORD00767,2024-02-11,CUST0069,Diya Nair,Male,56,East,Bhubaneswar,Sports,Running Shoes,4,4613.86,5,17532.67,Net Banking,0.0,8,4,No
+ORD00608,2024-02-12,CUST0246,Arjun Reddy,Female,39,North,Delhi,Electronics,Laptop,5,18611.62,0,93058.1,Net Banking,0.0,8,5,Yes
+ORD00369,2024-02-12,CUST0079,Kavya Nair,Male,64,West,Pune,Home & Kitchen,Bed Sheet Set,3,4249.38,10,11473.33,UPI,0.0,1,3,No
+ORD00252,2024-02-15,CUST0090,Sara Iyer,Female,45,West,Mumbai,Home & Kitchen,Table Lamp,4,2701.86,15,9186.32,UPI,0.0,2,5,Yes
+ORD00630,2024-02-15,CUST0325,Isha Nair,Male,25,East,Patna,Clothing,Sneakers,3,2113.71,5,6024.07,Credit Card,0.0,6,4,No
+ORD00338,2024-02-16,CUST0278,Vivaan Nair,Male,44,South,Chennai,Home & Kitchen,Table Lamp,5,1086.47,5,5160.73,UPI,0.0,10,4,No
+ORD00310,2024-02-16,CUST0258,Karan Nair,Female,27,Central,Bhopal,Sports,Cricket Bat,4,3967.8,5,15077.64,UPI,0.0,10,5,No
+ORD00634,2024-02-16,CUST0381,Isha Verma,Female,36,North,Lucknow,Home & Kitchen,Table Lamp,5,928.99,0,4644.95,Net Banking,0.0,10,5,Yes
+ORD00497,2024-02-16,CUST0194,Riya Mehta,Male,51,Central,Nagpur,Home & Kitchen,Non-stick Pan,3,5715.03,20,13716.07,Credit Card,0.0,3,3,No
+ORD00808,2024-02-16,CUST0305,Priya Gupta,Male,50,South,Hyderabad,Beauty,Shampoo,1,655.26,5,622.5,Debit Card,53.3,7,4,No
+ORD00641,2024-02-17,CUST0326,Zoya Gupta,Male,27,North,Lucknow,Books,Comic Book,5,463.79,10,2087.06,Debit Card,0.0,4,5,No
+ORD00096,2024-02-17,CUST0103,Isha Iyer,Male,64,North,Lucknow,Home & Kitchen,Bed Sheet Set,3,3691.09,15,9412.28,UPI,0.0,1,5,Yes
+ORD00873,2024-02-18,CUST0090,Aarav Reddy,Female,59,South,Hyderabad,Beauty,Lipstick,1,1640.03,10,1476.03,Credit Card,0.0,2,4,No
+ORD00245,2024-02-18,CUST0226,Arjun Iyer,Female,38,West,Pune,Electronics,Wireless Earbuds,5,12446.83,10,56010.74,UPI,0.0,2,5,No
+ORD00559,2024-02-20,CUST0309,Riya Iyer,Male,25,South,Chennai,Electronics,Wireless Earbuds,2,4342.23,15,7381.79,Credit Card,0.0,10,4,No
+ORD00620,2024-02-20,CUST0008,Zoya Singh,Male,36,West,Mumbai,Books,Comic Book,2,673.66,5,1279.95,Debit Card,0.0,10,5,No
+ORD00295,2024-02-20,CUST0007,Aditya Patel,Female,20,South,Hyderabad,Clothing,T-Shirt,1,2875.59,0,2875.59,Debit Card,0.0,2,5,No
+ORD00921,2024-02-20,CUST0068,Ananya Nair,Female,21,West,Ahmedabad,Sports,Cricket Bat,2,7669.72,15,13038.52,Credit Card,0.0,4,1,No
+ORD00834,2024-02-20,CUST0343,Ishaan Singh,Male,24,West,Ahmedabad,Electronics,Smartphone,3,5748.5,5,16383.22,UPI,0.0,1,4,Yes
+ORD00953,2024-02-22,CUST0263,Neha Das,Male,44,Central,Bhopal,Clothing,Jacket,5,2589.52,10,11652.84,Net Banking,0.0,1,4,No
+ORD00305,2024-02-22,CUST0363,Isha Iyer,Female,39,South,Hyderabad,Beauty,Face Wash,5,1744.59,0,8722.95,Debit Card,0.0,1,4,Yes
+ORD00604,2024-02-22,CUST0295,Kavya Patel,Male,28,South,Chennai,Electronics,Bluetooth Speaker,3,11150.14,10,30105.38,Debit Card,0.0,2,3,No
+ORD00159,2024-02-22,CUST0073,Priya Iyer,Female,45,Central,Bhopal,Beauty,Face Wash,4,245.84,20,786.69,UPI,88.53,7,5,No
+ORD00069,2024-02-22,CUST0268,Ananya Sharma,Female,21,Central,Raipur,Beauty,Lipstick,3,1208.76,5,3444.97,Debit Card,0.0,1,4,No
+ORD00205,2024-02-23,CUST0177,Ishaan Gupta,Female,27,West,Pune,Books,Biography,4,852.42,0,3409.68,UPI,0.0,5,5,No
+ORD00918,2024-02-23,CUST0154,Aditya Verma,Female,51,South,Bengaluru,Home & Kitchen,Air Fryer,4,5038.33,15,17130.32,Cash on Delivery,0.0,9,5,No
+ORD00302,2024-02-23,CUST0023,Sara Patel,Male,55,West,Ahmedabad,Books,Biography,5,219.97,20,879.88,Credit Card,70.47,3,3,No
+ORD00573,2024-02-23,CUST0202,Isha Patel,Male,27,North,Delhi,Home & Kitchen,Non-stick Pan,1,5584.42,5,5305.2,Credit Card,0.0,8,4,No
+ORD00904,2024-02-24,CUST0220,Riya Nair,Female,43,West,Ahmedabad,Clothing,Jacket,2,2042.43,5,3880.62,Debit Card,0.0,3,5,No
+ORD00909,2024-02-24,CUST0010,Meera Sharma,Other,27,West,Ahmedabad,Toys,Building Blocks,4,500.94,0,2003.76,Debit Card,0.0,5,3,No
+ORD00648,2024-02-25,CUST0229,Ishaan Das,Male,40,East,Patna,Electronics,Smartphone,1,9171.98,10,8254.78,Credit Card,0.0,1,1,No
+ORD00638,2024-02-25,CUST0084,Arjun Gupta,Female,30,North,Chandigarh,Home & Kitchen,Mixer Grinder,1,5627.11,15,4783.04,Credit Card,0.0,7,4,No
+ORD00321,2024-02-27,CUST0017,Riya Das,Male,31,West,Pune,Electronics,Smartphone,2,1367.71,20,2188.34,Net Banking,0.0,6,5,No
+ORD00471,2024-02-27,CUST0267,Ananya Gupta,Male,23,East,Patna,Toys,Action Figure,3,855.16,0,2565.48,Credit Card,0.0,3,5,No
+ORD00486,2024-02-27,CUST0202,Kabir Mehta,Female,41,South,Bengaluru,Home & Kitchen,Table Lamp,5,2068.69,15,8791.93,Credit Card,0.0,10,3,No
+ORD00315,2024-02-27,CUST0224,Kabir Sharma,Other,42,South,Bengaluru,Sports,Running Shoes,1,6397.68,0,6397.68,Credit Card,0.0,3,2,No
+ORD00959,2024-02-28,CUST0125,Priya Sharma,Male,44,North,Lucknow,Clothing,T-Shirt,5,450.49,10,2027.2,Net Banking,0.0,7,4,No
+ORD00029,2024-02-28,CUST0296,Isha Sharma,Male,36,Central,Raipur,Clothing,Kurta,3,1961.08,10,5294.92,Debit Card,0.0,10,5,No
+ORD00619,2024-03-01,CUST0282,Diya Verma,Female,31,North,Delhi,Clothing,Jacket,1,504.85,5,479.61,Net Banking,44.19,10,5,No
+ORD00400,2024-03-02,CUST0147,Rohan Iyer,Female,51,Central,Nagpur,Home & Kitchen,Mixer Grinder,4,3564.41,10,12831.88,UPI,0.0,9,1,No
+ORD00870,2024-03-03,CUST0002,Riya Nair,Male,37,West,Mumbai,Home & Kitchen,Table Lamp,5,5705.87,0,28529.35,Credit Card,0.0,4,4,No
+ORD00879,2024-03-03,CUST0074,Vivaan Patel,Female,34,East,Bhubaneswar,Electronics,Smartwatch,5,5050.16,5,23988.26,Credit Card,0.0,7,4,No
+ORD00082,2024-03-03,CUST0391,Vivaan Reddy,Female,42,South,Chennai,Toys,Building Blocks,2,1474.94,0,2949.88,Debit Card,0.0,2,5,Yes
+ORD00540,2024-03-03,CUST0188,Ishaan Nair,Female,34,North,Chandigarh,Clothing,Sneakers,1,1084.74,5,1030.5,Debit Card,0.0,10,4,No
+ORD00534,2024-03-05,CUST0314,Aditya Verma,Male,57,West,Mumbai,Grocery,Snacks Combo,3,1025.51,15,2615.05,UPI,0.0,9,4,No
+ORD00077,2024-03-05,CUST0016,Karan Gupta,Female,54,North,Lucknow,Grocery,Snacks Combo,3,210.42,0,631.26,Debit Card,38.55,6,4,No
+ORD00680,2024-03-07,CUST0305,Meera Reddy,Male,62,East,Bhubaneswar,Grocery,Tea Pack,2,137.49,5,261.23,Debit Card,40.96,6,5,No
+ORD00337,2024-03-09,CUST0037,Priya Das,Male,45,West,Pune,Clothing,Jacket,5,1585.04,10,7132.68,UPI,0.0,5,3,No
+ORD00815,2024-03-09,CUST0330,Neha Singh,Female,51,West,Ahmedabad,Sports,Cricket Bat,4,3013.73,10,10849.43,Debit Card,0.0,2,5,No
+ORD00415,2024-03-09,CUST0027,Karan Das,Other,39,South,Bengaluru,Grocery,Spice Set,5,264.5,20,1058.0,UPI,0.0,4,5,No
+ORD00603,2024-03-09,CUST0262,Diya Singh,Female,35,East,Patna,Grocery,Tea Pack,5,634.76,10,2856.42,Credit Card,0.0,4,4,Yes
+ORD00458,2024-03-10,CUST0274,Aarav Iyer,Female,57,East,Patna,Clothing,Sneakers,5,1238.89,10,5575.01,Credit Card,0.0,8,5,No
+ORD00005,2024-03-12,CUST0295,Aditya Verma,Female,52,East,Bhubaneswar,Beauty,Face Wash,2,326.47,15,555.0,Credit Card,92.26,3,4,No
+ORD00566,2024-03-12,CUST0150,Riya Nair,Female,54,West,Pune,Home & Kitchen,Table Lamp,4,2313.59,10,8328.92,Net Banking,0.0,9,3,No
+ORD00632,2024-03-13,CUST0318,Sara Das,Female,45,South,Bengaluru,Electronics,Smartwatch,3,11948.58,15,30468.88,UPI,0.0,3,5,No
+ORD00434,2024-03-14,CUST0046,Diya Iyer,Male,40,Central,Nagpur,Beauty,Lipstick,4,638.86,0,2555.44,Credit Card,0.0,4,3,No
+ORD00714,2024-03-15,CUST0126,Rohan Patel,Female,32,East,Kolkata,Clothing,T-Shirt,2,1632.47,20,2611.95,Credit Card,0.0,1,3,No
+ORD00976,2024-03-15,CUST0353,Ananya Sharma,Female,50,North,Lucknow,Beauty,Sunscreen,4,560.27,5,2129.03,UPI,0.0,9,3,No
+ORD00383,2024-03-15,CUST0372,Riya Iyer,Male,41,Central,Nagpur,Beauty,Perfume,3,832.17,10,2246.86,Debit Card,0.0,7,4,No
+ORD00855,2024-03-15,CUST0290,Arjun Nair,Male,41,Central,Raipur,Home & Kitchen,Air Fryer,4,601.81,5,2286.88,Credit Card,0.0,8,4,No
+ORD00580,2024-03-15,CUST0332,Aditya Sharma,Female,56,South,Bengaluru,Electronics,Wireless Earbuds,5,5809.07,0,29045.35,Debit Card,0.0,2,1,No
+ORD00331,2024-03-16,CUST0233,Rohan Gupta,Male,35,Central,Bhopal,Sports,Football,2,7225.79,0,14451.58,Debit Card,0.0,8,4,No
+ORD00408,2024-03-16,CUST0320,Priya Patel,Female,33,South,Hyderabad,Electronics,Bluetooth Speaker,4,12780.35,15,43453.19,Credit Card,0.0,10,5,No
+ORD00652,2024-03-18,CUST0303,Meera Sharma,Female,34,West,Pune,Home & Kitchen,Bed Sheet Set,5,1001.22,5,4755.8,Debit Card,0.0,1,5,No
+ORD00926,2024-03-18,CUST0060,Vivaan Nair,Female,49,South,Hyderabad,Beauty,Lipstick,5,979.56,5,4652.91,Debit Card,0.0,8,1,No
+ORD00631,2024-03-18,CUST0041,Rohan Das,Other,35,Central,Nagpur,Toys,Board Game,5,371.92,5,1766.62,UPI,0.0,1,5,No
+ORD00556,2024-03-18,CUST0392,Riya Verma,Female,27,West,Pune,Clothing,Sneakers,4,1160.48,25,3481.44,Net Banking,0.0,10,4,No
+ORD00764,2024-03-18,CUST0142,Meera Reddy,Male,19,North,Chandigarh,Books,Fiction Novel,4,296.68,10,1068.05,Cash on Delivery,0.0,5,5,No
+ORD00489,2024-03-20,CUST0002,Zoya Das,Male,18,West,Mumbai,Books,Cookbook,2,583.56,0,1167.12,UPI,0.0,4,1,No
+ORD00053,2024-03-21,CUST0311,Isha Nair,Male,51,South,Chennai,Sports,Dumbbells,3,6317.73,5,18005.53,Credit Card,0.0,10,5,Yes
+ORD00151,2024-03-21,CUST0142,Priya Verma,Female,41,East,Patna,Grocery,Tea Pack,5,590.86,15,2511.16,Debit Card,0.0,9,5,No
+ORD00596,2024-03-21,CUST0105,Diya Sharma,Female,30,Central,Bhopal,Clothing,Sneakers,1,1280.98,5,1216.93,Debit Card,0.0,4,4,No
+ORD00942,2024-03-22,CUST0293,Riya Sharma,Female,35,East,Bhubaneswar,Home & Kitchen,Air Fryer,1,483.72,25,362.79,Credit Card,89.1,5,5,No
+ORD00553,2024-03-23,CUST0238,Ishaan Nair,Male,21,Central,Nagpur,Beauty,Face Wash,2,2430.85,5,4618.62,Net Banking,0.0,7,5,Yes
+ORD00874,2024-03-24,CUST0345,Rahul Nair,Female,51,East,Patna,Beauty,Perfume,4,1938.09,5,7364.74,Credit Card,0.0,1,4,Yes
+ORD00938,2024-03-25,CUST0161,Arjun Sharma,Other,18,Central,Raipur,Beauty,Perfume,5,2254.22,0,11271.1,Net Banking,0.0,4,1,No
+ORD00555,2024-03-25,CUST0173,Priya Das,Female,62,North,Chandigarh,Sports,Dumbbells,5,2788.59,5,13245.8,Credit Card,0.0,8,2,No
+ORD00334,2024-03-26,CUST0060,Kabir Gupta,Male,31,East,Bhubaneswar,Toys,Action Figure,3,2247.7,15,5731.63,Cash on Delivery,0.0,3,4,No
+ORD00671,2024-03-26,CUST0313,Aditya Nair,Female,24,West,Ahmedabad,Electronics,Wireless Earbuds,2,9975.69,0,19951.38,Net Banking,0.0,2,5,No
+ORD00120,2024-03-26,CUST0382,Sara Iyer,Female,64,West,Mumbai,Electronics,Bluetooth Speaker,5,2065.09,5,9809.18,Credit Card,0.0,1,3,No
+ORD00908,2024-03-27,CUST0271,Diya Mehta,Male,53,South,Bengaluru,Grocery,Spice Set,2,304.01,15,516.82,Debit Card,35.22,2,4,No
+ORD00012,2024-03-28,CUST0152,Rahul Patel,Female,37,South,Chennai,Electronics,Smartphone,3,15968.17,5,45509.28,Debit Card,0.0,8,5,No
+ORD00925,2024-03-28,CUST0100,Priya Verma,Male,24,East,Bhubaneswar,Electronics,Wireless Earbuds,1,9618.72,0,9618.72,UPI,0.0,7,4,Yes
+ORD00768,2024-03-29,CUST0361,Rohan Das,Male,51,North,Chandigarh,Electronics,Smartphone,2,6971.09,0,13942.18,Cash on Delivery,0.0,7,4,No
+ORD00377,2024-03-30,CUST0039,Rahul Das,Male,56,Central,Raipur,Beauty,Sunscreen,4,877.95,5,3336.21,Credit Card,0.0,1,3,No
+ORD00515,2024-03-30,CUST0223,Kabir Iyer,Male,42,Central,Bhopal,Beauty,Lipstick,5,617.25,10,2777.62,UPI,0.0,6,4,No
+ORD00733,2024-03-30,CUST0375,Kabir Verma,Male,51,West,Pune,Toys,Puzzle Set,2,1569.32,15,2667.84,UPI,0.0,1,4,No
+ORD00464,2024-03-31,CUST0032,Ananya Verma,Female,45,North,Delhi,Beauty,Shampoo,3,532.23,5,1516.86,Cash on Delivery,0.0,8,5,No
+ORD00046,2024-04-01,CUST0275,Aman Mehta,Female,31,Central,Raipur,Home & Kitchen,Table Lamp,1,2154.87,15,1831.64,Credit Card,0.0,9,4,No
+ORD00293,2024-04-01,CUST0155,Diya Mehta,Male,33,East,Bhubaneswar,Toys,Action Figure,3,1875.48,15,4782.47,Credit Card,0.0,8,5,No
+ORD00618,2024-04-02,CUST0355,Ishaan Singh,Female,52,East,Kolkata,Home & Kitchen,Mixer Grinder,1,3380.94,10,3042.85,UPI,0.0,2,4,No
+ORD00339,2024-04-03,CUST0196,Aditya Mehta,Male,49,East,Kolkata,Clothing,Sneakers,3,2805.42,20,6733.01,Credit Card,0.0,10,4,No
+ORD00812,2024-04-04,CUST0267,Vivaan Patel,Female,53,Central,Bhopal,Grocery,Cooking Oil 1L,3,273.32,10,737.96,UPI,108.93,5,1,No
+ORD00747,2024-04-04,CUST0119,Kabir Nair,Male,44,Central,Nagpur,Electronics,Smartwatch,5,12502.95,10,56263.28,Cash on Delivery,0.0,3,4,No
+ORD00611,2024-04-04,CUST0131,Neha Singh,Female,33,South,Chennai,Sports,Dumbbells,4,3210.36,15,10915.22,UPI,0.0,1,4,No
+ORD00565,2024-04-04,CUST0211,Aarav Patel,Male,52,West,Mumbai,Clothing,T-Shirt,4,2090.5,0,8362.0,Net Banking,0.0,2,3,Yes
+ORD00323,2024-04-05,CUST0223,Rahul Sharma,Female,53,Central,Nagpur,Books,Biography,1,552.65,10,497.38,Debit Card,74.2,10,5,No
+ORD00924,2024-04-05,CUST0019,Karan Gupta,Female,33,North,Chandigarh,Grocery,Rice 5kg,5,595.63,15,2531.43,Credit Card,0.0,7,3,Yes
+ORD00110,2024-04-05,CUST0039,Rohan Sharma,Male,33,West,Ahmedabad,Books,Comic Book,1,477.04,10,429.34,Debit Card,99.63,7,4,No
+ORD00392,2024-04-05,CUST0382,Kavya Das,Female,45,North,Chandigarh,Grocery,Tea Pack,5,900.18,0,4500.9,Credit Card,0.0,9,3,No
+ORD00793,2024-04-06,CUST0339,Riya Reddy,Female,55,West,Ahmedabad,Books,Biography,5,364.14,5,1729.66,Credit Card,0.0,6,1,No
+ORD00585,2024-04-07,CUST0024,Diya Reddy,Female,43,North,Lucknow,Electronics,Bluetooth Speaker,5,7574.48,5,35978.78,Debit Card,0.0,4,5,No
+ORD00544,2024-04-08,CUST0087,Sara Singh,Male,22,West,Ahmedabad,Grocery,Tea Pack,5,337.41,10,1518.35,Cash on Delivery,0.0,3,4,Yes
+ORD00255,2024-04-08,CUST0176,Zoya Patel,Female,39,South,Chennai,Electronics,Wireless Earbuds,4,10702.56,20,34248.19,Net Banking,0.0,5,5,Yes
+ORD00262,2024-04-08,CUST0318,Riya Das,Male,27,Central,Bhopal,Beauty,Lipstick,3,446.42,5,1272.3,Debit Card,0.0,7,2,No
+ORD00200,2024-04-08,CUST0005,Vivaan Verma,Male,48,North,Chandigarh,Books,Comic Book,4,676.62,15,2300.51,Debit Card,0.0,6,4,No
+ORD00099,2024-04-08,CUST0159,Isha Sharma,Female,46,West,Mumbai,Home & Kitchen,Non-stick Pan,4,2306.16,5,8763.41,Net Banking,0.0,4,5,No
+ORD00215,2024-04-08,CUST0062,Priya Singh,Male,50,Central,Nagpur,Grocery,Tea Pack,4,329.37,5,1251.61,Debit Card,0.0,6,4,No
+ORD00416,2024-04-08,CUST0072,Riya Iyer,Female,38,East,Kolkata,Clothing,Jacket,4,1248.66,5,4744.91,Credit Card,0.0,8,1,No
+ORD00391,2024-04-08,CUST0337,Aditya Das,Female,29,Central,Bhopal,Sports,Running Shoes,2,6816.65,0,13633.3,Net Banking,0.0,10,4,No
+ORD00351,2024-04-09,CUST0120,Vivaan Gupta,Female,43,West,Pune,Electronics,Smartwatch,1,12719.03,0,12719.03,Credit Card,0.0,3,4,No
+ORD00014,2024-04-09,CUST0069,Rahul Singh,Male,56,South,Chennai,Books,Comic Book,2,621.54,0,1243.08,Debit Card,0.0,7,4,No
+ORD00307,2024-04-12,CUST0039,Diya Singh,Male,54,South,Hyderabad,Toys,Board Game,2,2374.95,10,4274.91,Credit Card,0.0,7,4,No
+ORD00582,2024-04-12,CUST0350,Rohan Sharma,Female,40,East,Bhubaneswar,Home & Kitchen,Bed Sheet Set,5,4965.01,5,23583.8,Credit Card,0.0,4,5,Yes
+ORD00001,2024-04-12,CUST0011,Aditya Nair,Female,25,North,Chandigarh,Sports,Yoga Mat,1,374.69,15,318.49,UPI,60.33,2,4,No
+ORD00209,2024-04-13,CUST0378,Karan Sharma,Male,44,South,Bengaluru,Electronics,Smartwatch,1,8648.39,25,6486.29,UPI,0.0,4,4,Yes
+ORD00276,2024-04-13,CUST0147,Meera Reddy,Female,29,South,Hyderabad,Toys,Remote Car,3,856.94,5,2442.28,Credit Card,0.0,3,3,No
+ORD00779,2024-04-13,CUST0073,Aman Iyer,Male,54,South,Bengaluru,Toys,Remote Car,2,1092.29,0,2184.58,Credit Card,0.0,4,1,Yes
+ORD00543,2024-04-14,CUST0012,Arjun Nair,Male,52,North,Chandigarh,Electronics,Laptop,5,18358.75,0,91793.75,Debit Card,0.0,10,4,No
+ORD00832,2024-04-15,CUST0271,Kavya Das,Male,21,Central,Bhopal,Sports,Football,2,7739.57,5,14705.18,Debit Card,0.0,8,4,No
+ORD00057,2024-04-15,CUST0080,Priya Iyer,Other,63,South,Hyderabad,Clothing,Jacket,5,1041.27,10,4685.72,Credit Card,0.0,9,4,Yes
+ORD00313,2024-04-15,CUST0012,Arjun Gupta,Female,63,South,Bengaluru,Home & Kitchen,Mixer Grinder,2,3206.27,15,5450.66,UPI,0.0,1,4,Yes
+ORD00595,2024-04-15,CUST0096,Kabir Verma,Female,42,Central,Bhopal,Clothing,Sneakers,3,569.26,10,1537.0,UPI,0.0,4,5,No
+ORD00640,2024-04-16,CUST0231,Rahul Patel,Male,44,East,Kolkata,Sports,Football,2,6804.26,0,13608.52,Credit Card,0.0,10,4,No
+ORD00004,2024-04-16,CUST0187,Kabir Sharma,Male,20,South,Bengaluru,Beauty,Face Wash,2,1509.68,10,2717.42,Credit Card,0.0,1,4,No
+ORD00975,2024-04-18,CUST0229,Kabir Das,Female,51,North,Lucknow,Electronics,Smartphone,5,22841.31,10,102785.9,UPI,0.0,7,4,No
+ORD00682,2024-04-18,CUST0044,Vivaan Nair,Other,24,South,Hyderabad,Sports,Running Shoes,1,2896.73,20,2317.38,Credit Card,0.0,9,1,No
+ORD00424,2024-04-18,CUST0174,Aman Sharma,Male,40,West,Mumbai,Electronics,Wireless Earbuds,5,9751.3,0,48756.5,Debit Card,0.0,2,5,No
+ORD00609,2024-04-20,CUST0125,Riya Reddy,Male,36,North,Lucknow,Home & Kitchen,Bed Sheet Set,1,3518.33,15,2990.58,UPI,0.0,10,5,No
+ORD00686,2024-04-20,CUST0207,Aditya Nair,Female,33,West,Pune,Books,Comic Book,3,315.84,15,805.39,Net Banking,39.1,6,2,No
+ORD00684,2024-04-20,CUST0156,Kavya Mehta,Female,18,West,Ahmedabad,Electronics,Smartphone,3,18776.28,20,45063.07,Net Banking,0.0,5,5,No
+ORD00212,2024-04-21,CUST0379,Neha Nair,Female,38,North,Chandigarh,Toys,Action Figure,3,869.98,0,2609.94,Credit Card,0.0,10,4,No
+ORD00730,2024-04-22,CUST0336,Karan Das,Female,47,East,Bhubaneswar,Electronics,Bluetooth Speaker,2,18746.79,20,29994.86,Credit Card,0.0,7,4,No
+ORD00143,2024-04-22,CUST0377,Diya Mehta,Female,43,North,Delhi,Clothing,Jacket,2,590.12,20,944.19,UPI,51.44,10,4,No
+ORD00150,2024-04-22,CUST0003,Zoya Das,Male,25,East,Patna,Electronics,Smartphone,5,7015.32,10,31568.94,UPI,0.0,9,1,Yes
+ORD00152,2024-04-22,CUST0376,Arjun Reddy,Male,36,West,Pune,Books,Comic Book,4,172.52,10,621.07,UPI,38.6,3,5,No
+ORD00900,2024-04-22,CUST0375,Ishaan Sharma,Male,38,West,Ahmedabad,Books,Self-Help Book,5,348.41,0,1742.05,Credit Card,0.0,1,5,No
+ORD00901,2024-04-23,CUST0118,Arjun Iyer,Female,33,North,Lucknow,Grocery,Spice Set,3,655.71,0,1967.13,Debit Card,0.0,5,4,No
+ORD00961,2024-04-24,CUST0241,Sara Verma,Female,19,North,Chandigarh,Books,Comic Book,4,797.27,0,3189.08,UPI,0.0,1,5,No
+ORD00379,2024-04-24,CUST0375,Aditya Mehta,Male,63,North,Delhi,Sports,Cricket Bat,5,5410.52,25,20289.45,UPI,0.0,1,3,No
+ORD00263,2024-04-25,CUST0349,Zoya Das,Female,56,North,Lucknow,Toys,Board Game,5,2345.09,0,11725.45,Cash on Delivery,0.0,1,2,No
+ORD00318,2024-04-26,CUST0155,Rahul Reddy,Female,34,South,Hyderabad,Clothing,Jacket,4,2843.38,5,10804.84,UPI,0.0,1,5,No
+ORD00484,2024-04-26,CUST0148,Arjun Singh,Female,36,South,Chennai,Electronics,Bluetooth Speaker,3,10708.64,10,28913.33,Debit Card,0.0,5,5,No
+ORD00852,2024-04-26,CUST0277,Ananya Das,Male,59,Central,Bhopal,Clothing,Sneakers,4,2157.5,10,7767.0,Credit Card,0.0,1,3,No
+ORD00324,2024-04-27,CUST0354,Arjun Singh,Female,40,North,Delhi,Books,Fiction Novel,4,833.1,5,3165.78,UPI,0.0,6,4,No
+ORD00716,2024-04-27,CUST0306,Sara Nair,Male,44,East,Patna,Beauty,Face Wash,5,1882.49,20,7529.96,Debit Card,0.0,8,4,No
+ORD00727,2024-04-27,CUST0126,Kavya Verma,Male,57,East,Bhubaneswar,Grocery,Rice 5kg,5,575.21,5,2732.25,UPI,0.0,9,2,No
+ORD00800,2024-04-27,CUST0213,Kavya Iyer,Male,18,East,Kolkata,Electronics,Wireless Earbuds,4,21286.53,0,85146.12,Cash on Delivery,0.0,4,3,No
+ORD00570,2024-04-27,CUST0361,Sara Gupta,Male,30,Central,Raipur,Home & Kitchen,Mixer Grinder,5,3127.29,20,12509.16,Debit Card,0.0,9,2,No
+ORD00947,2024-04-28,CUST0078,Aman Nair,Male,40,South,Hyderabad,Toys,Building Blocks,3,2175.67,20,5221.61,Credit Card,0.0,3,5,No
+ORD00532,2024-04-28,CUST0388,Sara Iyer,Male,32,Central,Raipur,Electronics,Laptop,5,19607.9,15,83333.58,Debit Card,0.0,9,5,No
+ORD00928,2024-04-29,CUST0202,Priya Mehta,Male,19,South,Hyderabad,Electronics,Smartphone,4,18980.81,0,75923.24,UPI,0.0,8,2,No
+ORD00314,2024-04-29,CUST0295,Aman Patel,Female,25,East,Bhubaneswar,Electronics,Bluetooth Speaker,5,17424.25,0,87121.25,Credit Card,0.0,8,3,No
+ORD00206,2024-04-29,CUST0009,Rahul Iyer,Female,54,West,Mumbai,Electronics,Wireless Earbuds,4,9952.35,0,39809.4,Cash on Delivery,0.0,9,1,No
+ORD00635,2024-04-30,CUST0111,Zoya Iyer,Female,59,East,Patna,Home & Kitchen,Bed Sheet Set,1,5937.7,20,4750.16,UPI,0.0,1,5,Yes
+ORD00007,2024-05-01,CUST0227,Zoya Mehta,Female,44,North,Delhi,Electronics,Bluetooth Speaker,1,9635.02,0,9635.02,UPI,0.0,10,5,No
+ORD00513,2024-05-01,CUST0073,Rohan Mehta,Male,35,North,Chandigarh,Grocery,Spice Set,5,340.15,0,1700.75,Credit Card,0.0,9,5,No
+ORD00165,2024-05-02,CUST0187,Riya Singh,Male,21,Central,Bhopal,Sports,Cricket Bat,2,1994.85,10,3590.73,Credit Card,0.0,2,3,No
+ORD00173,2024-05-03,CUST0344,Aditya Mehta,Female,21,East,Kolkata,Sports,Yoga Mat,3,2251.17,10,6078.16,Credit Card,0.0,7,5,No
+ORD00297,2024-05-04,CUST0235,Meera Iyer,Female,31,South,Hyderabad,Electronics,Laptop,5,22676.36,10,102043.62,UPI,0.0,1,5,No
+ORD00673,2024-05-05,CUST0374,Diya Nair,Female,62,West,Pune,Grocery,Spice Set,4,775.33,20,2481.06,Credit Card,0.0,2,4,No
+ORD00467,2024-05-05,CUST0217,Sara Mehta,Female,58,West,Mumbai,Books,Fiction Novel,2,540.06,20,864.1,UPI,99.73,4,5,No
+ORD00607,2024-05-05,CUST0186,Neha Das,Male,36,West,Ahmedabad,Sports,Yoga Mat,4,4278.31,0,17113.24,Debit Card,0.0,1,4,No
+ORD00831,2024-05-06,CUST0228,Rahul Gupta,Female,51,Central,Raipur,Home & Kitchen,Air Fryer,3,1174.34,10,3170.72,UPI,0.0,2,5,No
+ORD00319,2024-05-06,CUST0113,Ishaan Nair,Female,43,East,Bhubaneswar,Grocery,Spice Set,5,152.04,0,760.2,UPI,119.24,6,5,Yes
+ORD00978,2024-05-07,CUST0387,Rohan Das,Female,58,Central,Raipur,Grocery,Tea Pack,5,658.86,10,2964.87,Debit Card,0.0,1,5,No
+ORD00269,2024-05-07,CUST0354,Vivaan Mehta,Female,36,West,Ahmedabad,Home & Kitchen,Bed Sheet Set,1,4707.35,5,4471.98,Net Banking,0.0,10,4,No
+ORD00960,2024-05-07,CUST0167,Kavya Reddy,Female,22,Central,Raipur,Electronics,Wireless Earbuds,3,14689.87,15,37459.17,UPI,0.0,7,3,No
+ORD00080,2024-05-08,CUST0086,Rohan Nair,Female,33,West,Ahmedabad,Clothing,T-Shirt,3,515.04,0,1545.12,UPI,0.0,8,4,No
+ORD00994,2024-05-09,CUST0230,Rahul Reddy,Female,24,South,Bengaluru,Beauty,Perfume,4,2039.13,0,8156.52,Debit Card,0.0,7,4,Yes
+ORD00158,2024-05-09,CUST0193,Vivaan Reddy,Female,35,Central,Bhopal,Grocery,Spice Set,2,692.78,5,1316.28,Credit Card,0.0,2,3,No
+ORD00810,2024-05-09,CUST0291,Aditya Patel,Male,59,East,Bhubaneswar,Clothing,Jeans,4,2460.15,25,7380.45,Debit Card,0.0,1,5,Yes
+ORD00202,2024-05-10,CUST0054,Neha Gupta,Male,47,East,Kolkata,Electronics,Wireless Earbuds,4,21904.97,5,83238.89,Debit Card,0.0,3,5,No
+ORD00035,2024-05-10,CUST0042,Rohan Iyer,Female,40,North,Delhi,Electronics,Bluetooth Speaker,1,3787.82,15,3219.65,UPI,0.0,5,4,No
+ORD00015,2024-05-10,CUST0312,Riya Patel,Male,21,West,Ahmedabad,Beauty,Face Wash,4,1451.26,0,5805.04,Net Banking,0.0,5,5,No
+ORD00766,2024-05-11,CUST0304,Vivaan Singh,Male,38,North,Lucknow,Beauty,Face Wash,3,2070.56,10,5590.51,Debit Card,0.0,2,4,No
+ORD00457,2024-05-11,CUST0277,Vivaan Iyer,Female,43,East,Bhubaneswar,Home & Kitchen,Non-stick Pan,5,1029.34,10,4632.03,Debit Card,0.0,2,2,No
+ORD00597,2024-05-12,CUST0250,Vivaan Mehta,Female,56,North,Delhi,Clothing,Jeans,4,1653.65,0,6614.6,Cash on Delivery,0.0,8,4,No
+ORD00429,2024-05-12,CUST0181,Aditya Patel,Male,49,South,Hyderabad,Sports,Dumbbells,5,5044.93,25,18918.49,Credit Card,0.0,2,3,No
+ORD00830,2024-05-12,CUST0300,Aman Reddy,Male,47,North,Chandigarh,Clothing,Jacket,4,2287.03,20,7318.5,UPI,0.0,3,1,Yes
+ORD00818,2024-05-13,CUST0085,Isha Das,Male,41,South,Chennai,Books,Comic Book,3,794.75,0,2384.25,Credit Card,0.0,6,1,No
+ORD00485,2024-05-13,CUST0161,Isha Reddy,Other,35,North,Delhi,Clothing,Jeans,4,2666.05,15,9064.57,Credit Card,0.0,9,3,Yes
+ORD00093,2024-05-14,CUST0082,Ishaan Verma,Male,40,North,Lucknow,Electronics,Smartwatch,3,9900.21,5,28215.6,Credit Card,0.0,5,3,No
+ORD00224,2024-05-14,CUST0089,Aditya Mehta,Female,60,East,Patna,Toys,Action Figure,3,2467.78,10,6663.01,UPI,0.0,2,2,No
+ORD00848,2024-05-16,CUST0203,Vivaan Patel,Male,31,East,Bhubaneswar,Electronics,Laptop,4,1598.04,15,5433.34,Debit Card,0.0,5,4,Yes
+ORD00705,2024-05-16,CUST0179,Aarav Singh,Male,31,West,Pune,Grocery,Snacks Combo,4,350.93,0,1403.72,Credit Card,0.0,5,2,No
+ORD00753,2024-05-16,CUST0303,Rahul Verma,Female,47,East,Bhubaneswar,Home & Kitchen,Air Fryer,1,4781.42,20,3825.14,Debit Card,0.0,2,5,No
+ORD00598,2024-05-17,CUST0117,Rahul Nair,Male,45,North,Delhi,Electronics,Smartphone,1,1850.21,0,1850.21,Debit Card,0.0,6,5,No
+ORD00735,2024-05-18,CUST0341,Kavya Reddy,Male,61,North,Lucknow,Grocery,Rice 5kg,4,133.29,0,533.16,Debit Card,81.76,9,3,No
+ORD00083,2024-05-18,CUST0270,Kabir Reddy,Female,21,Central,Bhopal,Sports,Cricket Bat,4,2831.34,5,10759.09,Cash on Delivery,0.0,4,3,No
+ORD00731,2024-05-19,CUST0234,Sara Patel,Female,30,East,Patna,Clothing,Jacket,3,1343.4,25,3022.65,Credit Card,0.0,10,3,No
+ORD00882,2024-05-20,CUST0159,Ananya Patel,Female,40,Central,Bhopal,Grocery,Cooking Oil 1L,3,600.63,0,1801.89,Debit Card,0.0,7,5,Yes
+ORD00825,2024-05-20,CUST0153,Priya Iyer,Male,59,East,Bhubaneswar,Books,Self-Help Book,2,277.28,0,554.56,Credit Card,94.07,4,5,No
+ORD00501,2024-05-22,CUST0174,Rohan Patel,Male,36,Central,Raipur,Toys,Building Blocks,4,1069.47,0,4277.88,UPI,0.0,10,2,No
+ORD00292,2024-05-22,CUST0191,Karan Das,Male,40,West,Mumbai,Clothing,T-Shirt,4,2246.41,5,8536.36,Cash on Delivery,0.0,10,2,No
+ORD00775,2024-05-22,CUST0169,Karan Reddy,Male,22,West,Mumbai,Sports,Dumbbells,3,5737.99,15,14631.87,UPI,0.0,6,5,No
+ORD00414,2024-05-23,CUST0208,Riya Nair,Male,61,East,Patna,Clothing,Jacket,3,2275.8,0,6827.4,Credit Card,0.0,1,4,No
+ORD00422,2024-05-23,CUST0079,Diya Singh,Female,18,South,Bengaluru,Grocery,Rice 5kg,3,191.92,10,518.18,UPI,49.4,6,4,No
+ORD00892,2024-05-23,CUST0385,Kabir Sharma,Female,18,East,Kolkata,Books,Self-Help Book,4,726.3,0,2905.2,Net Banking,0.0,6,2,No
+ORD00171,2024-05-23,CUST0319,Aditya Sharma,Female,56,East,Patna,Home & Kitchen,Bed Sheet Set,1,3224.53,0,3224.53,Credit Card,0.0,1,5,No
+ORD00190,2024-05-23,CUST0366,Rohan Nair,Female,62,South,Chennai,Grocery,Spice Set,2,925.53,5,1758.51,UPI,0.0,1,4,No
+ORD00675,2024-05-24,CUST0121,Sara Gupta,Male,46,West,Pune,Clothing,T-Shirt,5,1639.68,20,6558.72,Credit Card,0.0,10,3,No
+ORD00554,2024-05-24,CUST0356,Sara Sharma,Male,59,East,Kolkata,Electronics,Smartwatch,4,18128.73,10,65263.43,Debit Card,0.0,3,3,No
+ORD00776,2024-05-24,CUST0089,Aditya Gupta,Female,37,West,Mumbai,Electronics,Laptop,1,19740.17,0,19740.17,Credit Card,0.0,7,5,Yes
+ORD00521,2024-05-24,CUST0178,Neha Verma,Male,58,South,Chennai,Electronics,Bluetooth Speaker,2,12120.82,20,19393.31,Debit Card,0.0,2,5,Yes
+ORD00977,2024-05-25,CUST0164,Aarav Nair,Female,58,East,Bhubaneswar,Electronics,Wireless Earbuds,2,7722.65,0,15445.3,Cash on Delivery,0.0,3,3,No
+ORD00683,2024-05-25,CUST0312,Neha Iyer,Male,44,Central,Raipur,Electronics,Laptop,5,18174.08,25,68152.8,UPI,0.0,8,3,No
+ORD00535,2024-05-25,CUST0022,Diya Nair,Male,26,North,Lucknow,Grocery,Snacks Combo,4,564.28,0,2257.12,Credit Card,0.0,2,5,Yes
+ORD00939,2024-05-26,CUST0119,Neha Iyer,Female,64,East,Kolkata,Electronics,Wireless Earbuds,2,4734.12,5,8994.83,UPI,0.0,4,5,No
+ORD00181,2024-05-26,CUST0260,Zoya Sharma,Female,47,North,Lucknow,Clothing,Jeans,5,1299.0,25,4871.25,Debit Card,0.0,2,4,No
+ORD00182,2024-05-27,CUST0059,Kavya Das,Female,53,East,Patna,Books,Cookbook,3,705.58,0,2116.74,UPI,0.0,1,4,No
+ORD00876,2024-05-27,CUST0263,Riya Mehta,Male,48,Central,Raipur,Electronics,Wireless Earbuds,4,5166.26,10,18598.54,Credit Card,0.0,2,4,No
+ORD00488,2024-05-28,CUST0353,Aditya Gupta,Male,52,North,Lucknow,Books,Cookbook,1,375.49,15,319.17,UPI,81.67,5,5,No
+ORD00999,2024-05-28,CUST0381,Ishaan Reddy,Female,38,North,Delhi,Electronics,Bluetooth Speaker,3,20447.05,15,52139.98,Credit Card,0.0,10,5,No
+ORD00298,2024-05-29,CUST0045,Aditya Nair,Female,30,Central,Bhopal,Books,Comic Book,5,161.73,5,768.22,Credit Card,51.01,6,3,Yes
+ORD00421,2024-05-30,CUST0008,Isha Sharma,Male,58,East,Kolkata,Clothing,Jeans,4,1799.21,15,6117.31,Cash on Delivery,0.0,4,4,No
+ORD00186,2024-05-30,CUST0063,Riya Reddy,Female,18,Central,Nagpur,Electronics,Smartwatch,3,5749.0,25,12935.25,Net Banking,0.0,9,3,No
+ORD00937,2024-05-30,CUST0226,Ishaan Verma,Female,37,North,Chandigarh,Clothing,T-Shirt,4,1405.23,0,5620.92,Debit Card,0.0,8,5,No
+ORD00204,2024-05-31,CUST0215,Kabir Reddy,Female,50,North,Delhi,Clothing,Sneakers,2,532.87,15,905.88,Net Banking,108.57,4,5,Yes
+ORD00984,2024-06-01,CUST0196,Priya Verma,Male,35,West,Ahmedabad,Home & Kitchen,Mixer Grinder,2,2484.57,10,4472.23,Debit Card,0.0,3,2,No
+ORD00216,2024-06-01,CUST0145,Isha Mehta,Female,60,East,Kolkata,Electronics,Smartphone,3,18161.17,0,54483.51,UPI,0.0,8,4,No
+ORD00332,2024-06-02,CUST0224,Isha Iyer,Female,30,East,Kolkata,Toys,Board Game,1,2332.94,10,2099.65,Debit Card,0.0,8,3,No
+ORD00567,2024-06-02,CUST0037,Aditya Reddy,Female,59,West,Ahmedabad,Grocery,Rice 5kg,4,845.74,10,3044.66,Credit Card,0.0,6,5,No
+ORD00273,2024-06-03,CUST0289,Vivaan Nair,Female,32,South,Bengaluru,Home & Kitchen,Bed Sheet Set,4,5182.11,5,19692.02,Credit Card,0.0,10,5,Yes
+ORD00871,2024-06-04,CUST0077,Aarav Sharma,Male,46,South,Hyderabad,Beauty,Face Wash,2,2228.74,15,3788.86,Debit Card,0.0,2,5,No
+ORD00805,2024-06-05,CUST0143,Rahul Singh,Male,44,South,Bengaluru,Beauty,Perfume,5,1400.17,15,5950.72,Net Banking,0.0,9,4,No
+ORD00791,2024-06-05,CUST0397,Ishaan Reddy,Female,51,Central,Nagpur,Toys,Remote Car,2,1474.07,5,2800.73,Cash on Delivery,0.0,3,4,No
+ORD00075,2024-06-05,CUST0288,Kabir Singh,Female,29,West,Mumbai,Books,Fiction Novel,5,578.5,15,2458.62,UPI,0.0,7,3,Yes
+ORD00807,2024-06-05,CUST0093,Ishaan Mehta,Female,49,West,Pune,Home & Kitchen,Non-stick Pan,4,4772.1,0,19088.4,Credit Card,0.0,5,5,No
+ORD00250,2024-06-06,CUST0389,Aarav Singh,Female,45,South,Hyderabad,Beauty,Lipstick,5,1351.95,5,6421.76,UPI,0.0,4,5,No
+ORD00958,2024-06-06,CUST0374,Priya Iyer,Male,62,South,Bengaluru,Toys,Remote Car,4,2437.66,5,9263.11,Net Banking,0.0,10,4,No
+ORD00801,2024-06-07,CUST0143,Meera Iyer,Male,41,Central,Raipur,Sports,Dumbbells,5,3587.17,20,14348.68,Credit Card,0.0,3,4,No
+ORD00361,2024-06-08,CUST0227,Kavya Iyer,Female,42,Central,Raipur,Beauty,Sunscreen,2,1961.41,20,3138.26,Debit Card,0.0,6,3,No
+ORD00118,2024-06-08,CUST0016,Diya Mehta,Other,55,North,Lucknow,Beauty,Shampoo,1,1012.35,15,860.5,UPI,59.62,6,4,No
+ORD00197,2024-06-08,CUST0259,Kavya Gupta,Female,36,North,Chandigarh,Beauty,Face Wash,3,1167.49,0,3502.47,Cash on Delivery,0.0,8,4,No
+ORD00219,2024-06-09,CUST0160,Aman Gupta,Other,56,North,Delhi,Sports,Yoga Mat,4,4458.22,15,15157.95,Credit Card,0.0,8,1,No
+ORD00266,2024-06-09,CUST0323,Ishaan Mehta,Female,46,South,Chennai,Electronics,Wireless Earbuds,1,10523.41,15,8944.9,UPI,0.0,3,5,No
+ORD00867,2024-06-09,CUST0106,Kavya Mehta,Female,46,Central,Bhopal,Clothing,Kurta,5,2798.21,0,13991.05,UPI,0.0,4,4,No
+ORD00023,2024-06-09,CUST0337,Karan Verma,Female,39,South,Hyderabad,Clothing,Kurta,1,1688.02,0,1688.02,Credit Card,0.0,4,4,No
+ORD00906,2024-06-10,CUST0026,Aman Mehta,Male,45,East,Bhubaneswar,Clothing,Sneakers,5,2811.95,0,14059.75,Debit Card,0.0,8,3,No
+ORD00060,2024-06-10,CUST0264,Sara Verma,Female,45,North,Lucknow,Toys,Action Figure,2,1499.08,0,2998.16,Credit Card,0.0,9,4,No
+ORD00430,2024-06-11,CUST0024,Kavya Gupta,Female,47,West,Pune,Electronics,Wireless Earbuds,1,11175.15,0,11175.15,Credit Card,0.0,8,3,No
+ORD00218,2024-06-11,CUST0003,Karan Mehta,Female,19,West,Pune,Clothing,Jeans,4,1724.98,0,6899.92,Credit Card,0.0,1,5,No
+ORD00446,2024-06-13,CUST0319,Diya Gupta,Female,57,South,Chennai,Clothing,Sneakers,1,1544.62,20,1235.7,Debit Card,0.0,6,4,No
+ORD00932,2024-06-13,CUST0242,Vivaan Iyer,Female,29,South,Hyderabad,Toys,Building Blocks,5,2020.77,10,9093.46,Debit Card,0.0,6,5,Yes
+ORD00761,2024-06-13,CUST0001,Zoya Das,Female,60,West,Ahmedabad,Beauty,Perfume,4,1370.7,5,5208.66,Net Banking,0.0,6,4,Yes
+ORD00591,2024-06-14,CUST0020,Kabir Gupta,Male,61,Central,Bhopal,Toys,Puzzle Set,2,2268.28,0,4536.56,Credit Card,0.0,10,5,No
+ORD00038,2024-06-15,CUST0291,Aman Gupta,Female,45,West,Mumbai,Grocery,Tea Pack,5,334.71,0,1673.55,Debit Card,0.0,7,5,No
+ORD00463,2024-06-15,CUST0166,Riya Das,Female,54,West,Ahmedabad,Home & Kitchen,Non-stick Pan,3,5078.72,15,12950.74,Credit Card,0.0,3,2,No
+ORD00368,2024-06-16,CUST0367,Vivaan Patel,Female,62,North,Chandigarh,Electronics,Bluetooth Speaker,5,13067.71,10,58804.7,Debit Card,0.0,6,5,No
+ORD00440,2024-06-16,CUST0382,Rohan Sharma,Male,44,South,Chennai,Beauty,Face Wash,1,1833.72,10,1650.35,UPI,0.0,2,5,No
+ORD00989,2024-06-16,CUST0005,Ishaan Sharma,Female,31,South,Bengaluru,Toys,Board Game,1,1040.54,5,988.51,Credit Card,79.77,3,2,No
+ORD00742,2024-06-16,CUST0086,Sara Nair,Male,48,East,Bhubaneswar,Grocery,Snacks Combo,3,302.79,25,681.28,Debit Card,49.38,3,4,Yes
+ORD00441,2024-06-18,CUST0236,Isha Sharma,Female,62,North,Delhi,Grocery,Rice 5kg,4,512.87,0,2051.48,Credit Card,0.0,8,4,No
+ORD00114,2024-06-19,CUST0349,Arjun Gupta,Female,62,South,Chennai,Grocery,Rice 5kg,5,727.62,10,3274.29,Net Banking,0.0,9,4,No
+ORD00740,2024-06-20,CUST0358,Zoya Sharma,Male,24,North,Lucknow,Clothing,Sneakers,3,2094.98,5,5970.69,Net Banking,0.0,3,4,No
+ORD00248,2024-06-20,CUST0328,Sara Das,Male,31,North,Chandigarh,Home & Kitchen,Non-stick Pan,5,1510.89,5,7176.73,Cash on Delivery,0.0,8,3,No
+ORD00487,2024-06-21,CUST0242,Zoya Verma,Female,62,West,Mumbai,Home & Kitchen,Mixer Grinder,5,466.48,15,1982.54,Debit Card,0.0,4,4,No
+ORD00469,2024-06-21,CUST0102,Riya Nair,Male,42,North,Chandigarh,Grocery,Spice Set,4,549.56,25,1648.68,UPI,0.0,3,5,Yes
+ORD00723,2024-06-21,CUST0294,Ishaan Sharma,Male,30,West,Mumbai,Books,Comic Book,3,665.92,20,1598.21,Debit Card,0.0,1,4,No
+ORD00439,2024-06-22,CUST0273,Isha Das,Male,40,North,Lucknow,Toys,Remote Car,5,1214.76,0,6073.8,Net Banking,0.0,1,4,No
+ORD00897,2024-06-23,CUST0047,Riya Nair,Male,18,North,Delhi,Electronics,Smartphone,1,6919.09,15,5881.23,Net Banking,0.0,6,4,No
+ORD00279,2024-06-24,CUST0092,Vivaan Mehta,Female,30,North,Chandigarh,Electronics,Smartphone,3,1571.61,10,4243.35,Cash on Delivery,0.0,10,5,No
+ORD00538,2024-06-25,CUST0127,Diya Reddy,Male,43,North,Lucknow,Clothing,Jeans,2,809.95,0,1619.9,UPI,0.0,9,5,No
+ORD00404,2024-06-25,CUST0380,Ishaan Gupta,Female,55,South,Bengaluru,Electronics,Wireless Earbuds,3,20194.29,5,57553.73,Credit Card,0.0,1,2,No
+ORD00868,2024-06-25,CUST0158,Aarav Verma,Male,39,East,Bhubaneswar,Grocery,Rice 5kg,3,244.52,5,696.88,Credit Card,85.85,8,2,No
+ORD00911,2024-06-26,CUST0121,Rohan Das,Female,34,South,Chennai,Grocery,Snacks Combo,3,707.07,25,1590.91,Cash on Delivery,0.0,4,4,No
+ORD00517,2024-06-26,CUST0370,Neha Iyer,Female,23,East,Kolkata,Grocery,Tea Pack,5,256.26,15,1089.1,Credit Card,0.0,1,3,Yes
+ORD00862,2024-06-27,CUST0239,Priya Iyer,Male,24,South,Bengaluru,Beauty,Face Wash,5,783.3,10,3524.85,UPI,0.0,7,5,No
+ORD00783,2024-06-27,CUST0324,Aarav Mehta,Female,59,West,Mumbai,Electronics,Bluetooth Speaker,5,23742.89,20,94971.56,Debit Card,0.0,7,4,No
+ORD00352,2024-06-28,CUST0210,Diya Patel,Male,25,North,Chandigarh,Electronics,Wireless Earbuds,3,22940.24,25,51615.54,UPI,0.0,7,4,No
+ORD00865,2024-06-28,CUST0136,Sara Iyer,Female,52,South,Chennai,Books,Cookbook,1,298.05,5,283.15,Net Banking,49.2,2,4,No
+ORD00261,2024-06-29,CUST0224,Neha Gupta,Male,49,Central,Raipur,Home & Kitchen,Table Lamp,2,1346.98,15,2289.87,Net Banking,0.0,3,5,No
+ORD00933,2024-06-30,CUST0069,Aarav Gupta,Male,23,West,Pune,Toys,Remote Car,5,1294.12,0,6470.6,Debit Card,0.0,9,3,No
+ORD00863,2024-06-30,CUST0156,Ishaan Verma,Male,36,Central,Nagpur,Clothing,Jeans,5,955.33,0,4776.65,Net Banking,0.0,8,5,Yes
+ORD00843,2024-06-30,CUST0117,Priya Das,Female,63,South,Bengaluru,Books,Biography,3,664.77,15,1695.16,UPI,0.0,10,4,No
+ORD00462,2024-06-30,CUST0095,Aarav Mehta,Female,37,North,Chandigarh,Electronics,Laptop,5,19872.48,0,99362.4,Credit Card,0.0,3,3,No
+ORD00610,2024-07-01,CUST0268,Riya Das,Female,64,East,Kolkata,Sports,Running Shoes,4,7453.46,5,28323.15,Debit Card,0.0,9,1,No
+ORD00599,2024-07-02,CUST0354,Vivaan Verma,Female,59,North,Lucknow,Home & Kitchen,Table Lamp,4,2351.48,0,9405.92,Debit Card,0.0,10,5,Yes
+ORD00164,2024-07-02,CUST0140,Aditya Nair,Female,48,East,Kolkata,Beauty,Lipstick,5,686.64,15,2918.22,Cash on Delivery,0.0,10,4,Yes
+ORD00426,2024-07-04,CUST0199,Diya Gupta,Female,60,West,Ahmedabad,Toys,Building Blocks,1,1868.4,0,1868.4,Cash on Delivery,0.0,2,5,No
+ORD00174,2024-07-05,CUST0011,Vivaan Das,Female,47,Central,Raipur,Clothing,Kurta,3,1663.58,15,4242.13,Debit Card,0.0,1,3,No
+ORD00071,2024-07-06,CUST0059,Ananya Patel,Female,29,West,Ahmedabad,Clothing,Jacket,1,1803.39,5,1713.22,Net Banking,0.0,10,5,No
+ORD00328,2024-07-07,CUST0163,Aditya Sharma,Male,22,South,Bengaluru,Home & Kitchen,Mixer Grinder,3,3699.9,15,9434.75,Debit Card,0.0,4,5,No
+ORD00393,2024-07-08,CUST0236,Ishaan Iyer,Female,45,West,Ahmedabad,Electronics,Wireless Earbuds,5,15584.91,5,74028.32,Cash on Delivery,0.0,9,5,No
+ORD00478,2024-07-08,CUST0046,Arjun Mehta,Male,19,East,Bhubaneswar,Clothing,Jeans,5,817.79,20,3271.16,Credit Card,0.0,3,4,No
+ORD00032,2024-07-08,CUST0217,Ishaan Verma,Male,59,Central,Raipur,Books,Cookbook,5,595.75,0,2978.75,Credit Card,0.0,6,5,No
+ORD00296,2024-07-08,CUST0133,Zoya Sharma,Female,26,Central,Bhopal,Electronics,Smartphone,1,20503.85,0,20503.85,UPI,0.0,5,5,No
+ORD00128,2024-07-08,CUST0141,Isha Verma,Male,35,West,Ahmedabad,Beauty,Sunscreen,5,2198.13,0,10990.65,Credit Card,0.0,4,3,No
+ORD00480,2024-07-09,CUST0080,Neha Das,Male,20,West,Pune,Clothing,Jacket,4,2658.81,5,10103.48,Debit Card,0.0,10,2,No
+ORD00264,2024-07-09,CUST0115,Isha Sharma,Female,32,North,Chandigarh,Grocery,Rice 5kg,2,757.54,0,1515.08,Credit Card,0.0,1,5,No
+ORD00244,2024-07-10,CUST0395,Zoya Das,Male,42,Central,Bhopal,Clothing,Sneakers,4,1171.83,10,4218.59,Net Banking,0.0,8,4,Yes
+ORD00021,2024-07-10,CUST0227,Ananya Sharma,Female,30,North,Delhi,Home & Kitchen,Air Fryer,3,869.3,5,2477.5,Net Banking,0.0,8,1,No
+ORD00390,2024-07-10,CUST0195,Kavya Reddy,Male,35,South,Bengaluru,Beauty,Face Wash,5,357.1,15,1517.68,Credit Card,0.0,4,4,Yes
+ORD00665,2024-07-10,CUST0257,Aarav Iyer,Male,56,West,Mumbai,Grocery,Snacks Combo,4,860.74,5,3270.81,Credit Card,0.0,5,5,Yes
+ORD00719,2024-07-12,CUST0039,Meera Das,Male,25,Central,Raipur,Clothing,Jeans,2,2739.2,0,5478.4,Credit Card,0.0,5,5,No
+ORD00443,2024-07-12,CUST0228,Isha Singh,Female,35,Central,Nagpur,Clothing,Kurta,2,2008.23,0,4016.46,Debit Card,0.0,7,3,Yes
+ORD00898,2024-07-12,CUST0379,Rohan Verma,Male,18,East,Bhubaneswar,Sports,Football,2,4283.99,5,8139.58,Credit Card,0.0,1,5,No
+ORD00616,2024-07-13,CUST0399,Kavya Iyer,Female,42,South,Hyderabad,Electronics,Laptop,1,4679.48,0,4679.48,Debit Card,0.0,1,5,No
+ORD00617,2024-07-13,CUST0225,Priya Nair,Female,61,Central,Nagpur,Grocery,Snacks Combo,4,689.88,0,2759.52,Credit Card,0.0,2,5,No
+ORD00225,2024-07-13,CUST0329,Riya Reddy,Male,35,North,Chandigarh,Grocery,Cooking Oil 1L,5,1130.3,0,5651.5,UPI,0.0,4,4,No
+ORD00797,2024-07-14,CUST0344,Priya Singh,Male,24,North,Lucknow,Beauty,Face Wash,1,2422.95,15,2059.51,Credit Card,0.0,4,5,No
+ORD00380,2024-07-14,CUST0285,Riya Das,Female,31,East,Kolkata,Home & Kitchen,Air Fryer,3,2534.16,0,7602.48,Credit Card,0.0,4,4,No
+ORD00308,2024-07-14,CUST0082,Isha Patel,Male,61,West,Pune,Electronics,Laptop,2,11519.08,0,23038.16,Debit Card,0.0,4,3,No
+ORD00169,2024-07-16,CUST0198,Rahul Patel,Female,63,East,Kolkata,Grocery,Tea Pack,2,947.87,10,1706.17,Net Banking,0.0,10,4,No
+ORD00781,2024-07-16,CUST0077,Aman Iyer,Female,26,East,Patna,Clothing,Jeans,1,1375.0,0,1375.0,Credit Card,0.0,4,5,No
+ORD00094,2024-07-19,CUST0223,Karan Verma,Female,45,East,Kolkata,Home & Kitchen,Air Fryer,3,5678.61,0,17035.83,Credit Card,0.0,6,5,No
+ORD00172,2024-07-19,CUST0302,Ishaan Patel,Female,58,Central,Nagpur,Books,Biography,2,498.25,10,896.85,Credit Card,68.55,6,5,No
+ORD00522,2024-07-19,CUST0348,Arjun Nair,Female,60,South,Bengaluru,Grocery,Spice Set,3,159.38,15,406.42,Debit Card,39.1,4,1,No
+ORD00968,2024-07-19,CUST0102,Ishaan Patel,Male,46,Central,Raipur,Beauty,Lipstick,5,1375.76,5,6534.86,Credit Card,0.0,10,4,No
+ORD00849,2024-07-20,CUST0051,Priya Singh,Male,26,South,Hyderabad,Toys,Board Game,3,2159.34,0,6478.02,Debit Card,0.0,10,4,Yes
+ORD00061,2024-07-20,CUST0149,Riya Gupta,Female,18,Central,Nagpur,Grocery,Spice Set,5,459.91,0,2299.55,Net Banking,0.0,3,4,No
+ORD00163,2024-07-21,CUST0344,Aarav Patel,Male,64,West,Pune,Beauty,Sunscreen,2,2168.96,5,4121.02,UPI,0.0,2,4,No
+ORD00491,2024-07-21,CUST0289,Ishaan Sharma,Female,42,West,Ahmedabad,Clothing,Jacket,4,1744.16,20,5581.31,Debit Card,0.0,8,4,No
+ORD00341,2024-07-22,CUST0242,Aarav Reddy,Female,26,West,Pune,Electronics,Laptop,1,18574.59,15,15788.4,Credit Card,0.0,10,4,No
+ORD00606,2024-07-23,CUST0371,Ananya Sharma,Male,22,East,Patna,Beauty,Sunscreen,2,654.63,0,1309.26,Cash on Delivery,0.0,2,3,No
+ORD00052,2024-07-24,CUST0057,Aditya Gupta,Male,55,South,Hyderabad,Toys,Puzzle Set,5,2187.05,0,10935.25,UPI,0.0,6,4,No
+ORD00106,2024-07-25,CUST0293,Vivaan Patel,Male,47,North,Chandigarh,Clothing,Sneakers,1,2816.25,0,2816.25,UPI,0.0,6,3,No
+ORD00578,2024-07-25,CUST0353,Neha Patel,Female,56,Central,Nagpur,Toys,Building Blocks,4,1786.76,20,5717.63,Credit Card,0.0,4,4,No
+ORD00201,2024-07-26,CUST0261,Riya Gupta,Male,54,North,Delhi,Grocery,Tea Pack,4,654.81,15,2226.35,Debit Card,0.0,10,3,No
+ORD00962,2024-07-27,CUST0280,Diya Verma,Male,50,South,Hyderabad,Sports,Cricket Bat,1,4006.65,10,3605.98,Credit Card,0.0,6,2,No
+ORD00857,2024-07-28,CUST0381,Karan Reddy,Female,55,Central,Raipur,Electronics,Bluetooth Speaker,4,9153.35,5,34782.73,UPI,0.0,6,5,No
+ORD00826,2024-07-28,CUST0012,Zoya Nair,Male,34,South,Bengaluru,Clothing,Jacket,1,2239.84,0,2239.84,Debit Card,0.0,5,3,No
+ORD00677,2024-07-30,CUST0175,Neha Nair,Female,21,North,Chandigarh,Grocery,Cooking Oil 1L,4,530.42,10,1909.51,Credit Card,0.0,10,5,No
+ORD00490,2024-07-31,CUST0225,Diya Mehta,Male,53,Central,Raipur,Home & Kitchen,Table Lamp,4,2505.25,20,8016.8,UPI,0.0,8,5,No
+ORD00636,2024-08-01,CUST0014,Ishaan Verma,Female,34,West,Mumbai,Electronics,Laptop,1,23767.48,0,23767.48,UPI,0.0,2,2,No
+ORD00431,2024-08-02,CUST0316,Rahul Iyer,Male,30,Central,Nagpur,Grocery,Rice 5kg,4,284.22,0,1136.88,Cash on Delivery,0.0,8,2,No
+ORD00009,2024-08-02,CUST0098,Arjun Das,Male,29,West,Pune,Grocery,Tea Pack,4,954.18,0,3816.72,UPI,0.0,5,4,Yes
+ORD00883,2024-08-02,CUST0071,Aditya Verma,Female,42,West,Ahmedabad,Home & Kitchen,Bed Sheet Set,5,3410.13,5,16198.12,Credit Card,0.0,1,5,No
+ORD00803,2024-08-03,CUST0076,Karan Patel,Male,21,East,Patna,Grocery,Snacks Combo,4,338.65,25,1015.95,Debit Card,0.0,9,3,No
+ORD00653,2024-08-03,CUST0287,Rohan Nair,Male,63,West,Ahmedabad,Electronics,Smartphone,5,4324.22,25,16215.82,UPI,0.0,5,5,No
+ORD00455,2024-08-04,CUST0209,Neha Iyer,Female,48,South,Bengaluru,Sports,Running Shoes,3,5314.22,10,14348.39,Credit Card,0.0,7,4,No
+ORD00070,2024-08-04,CUST0143,Ishaan Iyer,Female,42,East,Bhubaneswar,Books,Comic Book,3,158.73,10,428.57,Debit Card,47.66,7,5,No
+ORD00398,2024-08-04,CUST0084,Rahul Gupta,Female,43,West,Ahmedabad,Home & Kitchen,Bed Sheet Set,5,3473.51,0,17367.55,Debit Card,0.0,2,2,No
+ORD00541,2024-08-04,CUST0362,Riya Reddy,Other,33,Central,Bhopal,Grocery,Spice Set,3,413.19,20,991.66,Net Banking,52.69,10,4,No
+ORD00342,2024-08-05,CUST0324,Aditya Iyer,Male,57,South,Bengaluru,Clothing,Kurta,1,1291.37,10,1162.23,UPI,0.0,2,2,No
+ORD00824,2024-08-05,CUST0154,Riya Nair,Male,56,Central,Raipur,Electronics,Bluetooth Speaker,4,7379.03,0,29516.12,UPI,0.0,10,4,No
+ORD00102,2024-08-05,CUST0188,Rahul Sharma,Female,53,West,Mumbai,Beauty,Face Wash,3,1360.08,20,3264.19,Debit Card,0.0,2,5,No
+ORD00336,2024-08-07,CUST0222,Sara Verma,Female,35,South,Hyderabad,Electronics,Smartwatch,1,18630.97,0,18630.97,Debit Card,0.0,1,4,No
+ORD00154,2024-08-07,CUST0324,Kavya Singh,Male,60,West,Mumbai,Toys,Remote Car,1,1514.04,0,1514.04,Debit Card,0.0,6,1,No
+ORD00470,2024-08-07,CUST0392,Isha Das,Female,58,East,Bhubaneswar,Toys,Building Blocks,5,646.19,20,2584.76,Debit Card,0.0,3,5,No
+ORD00249,2024-08-07,CUST0251,Ishaan Verma,Male,56,North,Chandigarh,Sports,Cricket Bat,4,7704.63,20,24654.82,Credit Card,0.0,3,5,No
+ORD00902,2024-08-09,CUST0277,Ananya Singh,Female,61,North,Lucknow,Grocery,Rice 5kg,4,721.93,5,2743.33,Net Banking,0.0,3,5,No
+ORD00428,2024-08-10,CUST0349,Arjun Sharma,Female,40,West,Ahmedabad,Grocery,Rice 5kg,3,1070.84,0,3212.52,UPI,0.0,10,4,No
+ORD00710,2024-08-10,CUST0242,Arjun Singh,Male,40,South,Hyderabad,Grocery,Snacks Combo,2,129.17,20,206.67,Net Banking,64.96,6,4,No
+ORD00353,2024-08-10,CUST0306,Priya Singh,Male,23,Central,Nagpur,Clothing,Sneakers,1,1620.83,0,1620.83,Debit Card,0.0,5,5,No
+ORD00536,2024-08-11,CUST0383,Riya Reddy,Male,62,Central,Bhopal,Books,Cookbook,5,771.5,15,3278.88,Debit Card,0.0,9,4,No
+ORD00138,2024-08-12,CUST0236,Rahul Verma,Male,51,Central,Bhopal,Electronics,Laptop,2,17987.08,25,26980.62,Credit Card,0.0,10,3,Yes
+ORD00728,2024-08-12,CUST0301,Neha Verma,Female,49,East,Patna,Home & Kitchen,Table Lamp,4,800.42,0,3201.68,Credit Card,0.0,2,5,No
+ORD00777,2024-08-12,CUST0176,Neha Singh,Male,33,East,Bhubaneswar,Home & Kitchen,Mixer Grinder,4,2949.78,20,9439.3,Debit Card,0.0,6,4,No
+ORD00155,2024-08-12,CUST0146,Zoya Nair,Male,44,East,Kolkata,Sports,Football,4,7639.06,15,25972.8,Debit Card,0.0,4,5,No
+ORD00129,2024-08-12,CUST0274,Priya Verma,Male,58,North,Delhi,Grocery,Rice 5kg,2,623.19,20,997.1,Net Banking,106.94,10,5,No
+ORD00238,2024-08-13,CUST0332,Zoya Mehta,Male,41,Central,Nagpur,Books,Fiction Novel,1,709.6,0,709.6,Debit Card,54.53,6,2,No
+ORD00952,2024-08-13,CUST0291,Riya Patel,Male,61,Central,Bhopal,Home & Kitchen,Table Lamp,2,2678.13,20,4285.01,Credit Card,0.0,10,3,No
+ORD00493,2024-08-14,CUST0077,Rohan Singh,Male,60,South,Chennai,Books,Fiction Novel,5,834.36,0,4171.8,Credit Card,0.0,1,4,No
+ORD00211,2024-08-14,CUST0061,Arjun Sharma,Female,26,Central,Bhopal,Home & Kitchen,Non-stick Pan,5,1158.35,15,4922.99,UPI,0.0,9,2,No
+ORD00802,2024-08-15,CUST0065,Priya Verma,Male,21,South,Chennai,Beauty,Sunscreen,1,1447.24,15,1230.15,Debit Card,0.0,3,3,No
+ORD00685,2024-08-15,CUST0367,Aditya Das,Female,44,West,Mumbai,Toys,Building Blocks,3,316.96,0,950.88,UPI,64.91,5,4,No
+ORD00920,2024-08-16,CUST0293,Sara Singh,Female,62,West,Pune,Toys,Puzzle Set,5,1987.79,15,8448.11,Credit Card,0.0,10,4,Yes
+ORD00758,2024-08-16,CUST0345,Sara Singh,Male,52,West,Ahmedabad,Electronics,Wireless Earbuds,5,4717.87,15,20050.95,UPI,0.0,4,5,Yes
+ORD00492,2024-08-16,CUST0233,Ananya Verma,Female,62,West,Mumbai,Clothing,T-Shirt,4,2666.81,0,10667.24,Debit Card,0.0,3,5,No
+ORD00579,2024-08-16,CUST0391,Ananya Singh,Male,57,East,Patna,Toys,Action Figure,3,2233.19,15,5694.63,Cash on Delivery,0.0,2,4,No
+ORD00709,2024-08-16,CUST0181,Vivaan Verma,Male,41,West,Ahmedabad,Electronics,Smartphone,3,4936.87,10,13329.55,Cash on Delivery,0.0,7,3,No
+ORD00233,2024-08-17,CUST0123,Ishaan Nair,Male,21,West,Ahmedabad,Clothing,Kurta,1,1422.62,5,1351.49,Net Banking,0.0,10,5,No
+ORD00437,2024-08-17,CUST0222,Neha Mehta,Male,38,East,Patna,Electronics,Laptop,3,17635.4,15,44970.27,Net Banking,0.0,9,4,Yes
+ORD00127,2024-08-18,CUST0269,Diya Patel,Male,34,South,Chennai,Beauty,Perfume,2,790.51,0,1581.02,UPI,0.0,4,2,No
+ORD00789,2024-08-18,CUST0019,Vivaan Patel,Male,39,North,Chandigarh,Electronics,Smartwatch,4,8375.21,0,33500.84,UPI,0.0,10,4,No
+ORD00670,2024-08-18,CUST0001,Ishaan Verma,Female,39,South,Hyderabad,Home & Kitchen,Air Fryer,3,3390.56,0,10171.68,Debit Card,0.0,5,1,No
+ORD00113,2024-08-18,CUST0004,Sara Sharma,Female,46,East,Kolkata,Books,Fiction Novel,3,375.87,0,1127.61,UPI,0.0,9,1,No
+ORD00090,2024-08-18,CUST0328,Neha Gupta,Female,58,West,Ahmedabad,Clothing,Jacket,1,1794.25,20,1435.4,Debit Card,0.0,1,5,Yes
+ORD00407,2024-08-20,CUST0163,Arjun Singh,Female,39,East,Patna,Beauty,Lipstick,3,773.04,20,1855.3,Debit Card,0.0,10,5,Yes
+ORD00681,2024-08-20,CUST0120,Kabir Patel,Female,57,East,Patna,Clothing,Jeans,5,1326.41,20,5305.64,UPI,0.0,8,5,No
+ORD00199,2024-08-20,CUST0262,Karan Iyer,Male,35,South,Hyderabad,Toys,Action Figure,4,1322.12,5,5024.06,Credit Card,0.0,6,1,No
+ORD00498,2024-08-20,CUST0166,Aman Gupta,Male,46,Central,Nagpur,Electronics,Smartwatch,1,24966.54,10,22469.89,Credit Card,0.0,8,5,No
+ORD00627,2024-08-20,CUST0002,Aman Nair,Male,33,Central,Bhopal,Beauty,Sunscreen,3,907.5,10,2450.25,UPI,0.0,2,5,No
+ORD00142,2024-08-20,CUST0239,Isha Das,Female,60,South,Chennai,Clothing,Kurta,5,2242.81,5,10653.35,Cash on Delivery,0.0,9,4,No
+ORD00139,2024-08-21,CUST0185,Sara Mehta,Male,21,West,Ahmedabad,Sports,Running Shoes,5,3102.03,20,12408.12,Debit Card,0.0,10,5,No
+ORD00970,2024-08-22,CUST0288,Meera Nair,Male,52,Central,Raipur,Clothing,T-Shirt,4,2476.24,10,8914.46,Cash on Delivery,0.0,9,4,No
+ORD00432,2024-08-22,CUST0378,Neha Nair,Female,60,East,Kolkata,Home & Kitchen,Table Lamp,5,5676.89,0,28384.45,Debit Card,0.0,1,4,No
+ORD00574,2024-08-23,CUST0243,Aditya Patel,Female,26,Central,Raipur,Grocery,Snacks Combo,5,1098.38,5,5217.3,UPI,0.0,3,5,Yes
+ORD00749,2024-08-23,CUST0114,Kabir Iyer,Male,34,Central,Nagpur,Electronics,Smartphone,5,8584.23,5,40775.09,Debit Card,0.0,3,4,Yes
+ORD00965,2024-08-24,CUST0019,Rahul Singh,Female,55,West,Pune,Electronics,Smartphone,2,8836.19,15,15021.52,UPI,0.0,10,5,No
+ORD00326,2024-08-24,CUST0344,Ishaan Nair,Female,23,North,Delhi,Toys,Board Game,4,493.25,0,1973.0,Debit Card,0.0,6,4,No
+ORD00919,2024-08-26,CUST0347,Meera Nair,Female,63,South,Bengaluru,Sports,Football,3,2239.27,0,6717.81,Credit Card,0.0,1,4,No
+ORD00637,2024-08-26,CUST0231,Priya Gupta,Male,62,South,Bengaluru,Toys,Puzzle Set,1,380.03,15,323.03,Cash on Delivery,47.27,8,5,No
+ORD00537,2024-08-26,CUST0003,Ananya Reddy,Female,26,Central,Bhopal,Electronics,Wireless Earbuds,5,20713.89,0,103569.45,Credit Card,0.0,10,5,Yes
+ORD00109,2024-08-28,CUST0364,Arjun Gupta,Male,20,Central,Bhopal,Grocery,Tea Pack,5,891.9,0,4459.5,UPI,0.0,6,5,Yes
+ORD00529,2024-08-29,CUST0007,Ishaan Gupta,Female,41,East,Bhubaneswar,Home & Kitchen,Non-stick Pan,2,3664.79,10,6596.62,Cash on Delivery,0.0,8,5,No
+ORD00043,2024-08-29,CUST0102,Aditya Verma,Female,29,South,Bengaluru,Electronics,Bluetooth Speaker,4,2929.75,5,11133.05,Net Banking,0.0,4,3,No
+ORD00119,2024-08-30,CUST0108,Kavya Iyer,Male,59,Central,Raipur,Beauty,Face Wash,1,347.16,20,277.73,Cash on Delivery,109.73,3,4,No
+ORD00706,2024-08-30,CUST0206,Diya Nair,Male,48,South,Hyderabad,Books,Comic Book,5,448.88,5,2132.18,UPI,0.0,7,2,No
+ORD00853,2024-08-31,CUST0141,Neha Verma,Female,23,North,Delhi,Beauty,Perfume,1,2012.27,20,1609.82,Credit Card,0.0,2,4,No
+ORD00033,2024-08-31,CUST0061,Kabir Gupta,Female,43,North,Lucknow,Electronics,Laptop,5,15165.38,5,72035.55,Net Banking,0.0,6,4,No
+ORD00278,2024-09-02,CUST0168,Rahul Das,Male,55,South,Chennai,Clothing,T-Shirt,2,2609.6,0,5219.2,UPI,0.0,7,5,No
+ORD00161,2024-09-03,CUST0305,Zoya Nair,Female,33,South,Chennai,Beauty,Shampoo,2,1502.54,10,2704.57,Cash on Delivery,0.0,2,5,No
+ORD00330,2024-09-03,CUST0074,Karan Verma,Male,42,East,Bhubaneswar,Toys,Puzzle Set,1,812.67,0,812.67,Net Banking,73.67,6,5,No
+ORD00590,2024-09-05,CUST0382,Kavya Iyer,Male,37,West,Ahmedabad,Toys,Remote Car,5,2049.94,0,10249.7,UPI,0.0,2,3,No
+ORD00633,2024-09-05,CUST0316,Aarav Gupta,Male,33,South,Hyderabad,Books,Self-Help Book,3,818.12,10,2208.92,Credit Card,0.0,9,4,No
+ORD00568,2024-09-06,CUST0352,Arjun Singh,Male,30,North,Chandigarh,Grocery,Cooking Oil 1L,5,102.05,10,459.22,Credit Card,98.6,8,3,Yes
+ORD00530,2024-09-07,CUST0084,Aarav Patel,Female,26,West,Mumbai,Home & Kitchen,Bed Sheet Set,3,2649.26,5,7550.39,UPI,0.0,3,4,No
+ORD00459,2024-09-08,CUST0320,Aman Reddy,Female,62,East,Patna,Books,Biography,1,807.32,0,807.32,Credit Card,52.74,4,4,No
+ORD00066,2024-09-08,CUST0200,Riya Das,Female,24,East,Patna,Clothing,Sneakers,1,2603.57,0,2603.57,Net Banking,0.0,6,5,No
+ORD00027,2024-09-09,CUST0073,Isha Reddy,Male,39,Central,Nagpur,Home & Kitchen,Bed Sheet Set,1,3351.6,0,3351.6,UPI,0.0,10,3,No
+ORD00524,2024-09-09,CUST0084,Meera Verma,Female,48,Central,Bhopal,Electronics,Smartphone,5,7198.58,0,35992.9,Debit Card,0.0,5,5,No
+ORD00436,2024-09-09,CUST0153,Ananya Reddy,Female,50,South,Hyderabad,Electronics,Laptop,4,20394.12,20,65261.18,Credit Card,0.0,1,3,No
+ORD00265,2024-09-09,CUST0186,Aman Reddy,Male,24,East,Kolkata,Books,Self-Help Book,2,644.62,20,1031.39,UPI,0.0,10,2,No
+ORD00646,2024-09-09,CUST0066,Aarav Patel,Female,41,West,Mumbai,Sports,Football,3,4867.3,5,13871.8,UPI,0.0,9,5,No
+ORD00374,2024-09-09,CUST0004,Diya Patel,Male,28,Central,Nagpur,Clothing,Jacket,4,1056.36,5,4014.17,Credit Card,0.0,3,4,No
+ORD00796,2024-09-10,CUST0129,Arjun Singh,Male,35,North,Chandigarh,Electronics,Wireless Earbuds,3,21020.81,0,63062.43,UPI,0.0,7,5,No
+ORD00817,2024-09-10,CUST0003,Arjun Reddy,Female,59,South,Hyderabad,Beauty,Sunscreen,4,591.9,10,2130.84,Net Banking,0.0,9,5,No
+ORD00194,2024-09-10,CUST0313,Arjun Iyer,Male,25,West,Pune,Books,Fiction Novel,5,884.94,5,4203.46,UPI,0.0,10,5,Yes
+ORD00210,2024-09-10,CUST0241,Priya Das,Male,56,South,Chennai,Toys,Puzzle Set,1,1847.18,5,1754.82,Debit Card,0.0,8,3,No
+ORD00347,2024-09-10,CUST0394,Neha Reddy,Male,21,Central,Bhopal,Toys,Action Figure,2,969.89,10,1745.8,Credit Card,0.0,8,5,No
+ORD00951,2024-09-12,CUST0320,Isha Mehta,Male,32,North,Chandigarh,Beauty,Shampoo,5,421.19,0,2105.95,Cash on Delivery,0.0,5,1,No
+ORD00526,2024-09-12,CUST0111,Neha Reddy,Female,27,South,Chennai,Electronics,Laptop,5,13322.56,10,59951.52,UPI,0.0,4,3,No
+ORD00267,2024-09-12,CUST0056,Ananya Nair,Female,64,West,Mumbai,Sports,Football,5,7299.15,10,32846.18,Credit Card,0.0,8,5,No
+ORD00644,2024-09-13,CUST0345,Meera Singh,Female,42,North,Chandigarh,Home & Kitchen,Mixer Grinder,4,4737.07,0,18948.28,UPI,0.0,1,5,No
+ORD00359,2024-09-14,CUST0164,Priya Reddy,Male,30,Central,Nagpur,Sports,Dumbbells,2,2213.73,0,4427.46,Net Banking,0.0,10,5,No
+ORD00505,2024-09-15,CUST0375,Neha Verma,Female,18,South,Chennai,Grocery,Tea Pack,1,626.94,10,564.25,Debit Card,78.2,1,2,No
+ORD00737,2024-09-15,CUST0264,Aman Mehta,Female,46,South,Hyderabad,Beauty,Perfume,2,521.87,10,939.37,Cash on Delivery,74.11,2,4,No
+ORD00133,2024-09-15,CUST0039,Isha Das,Female,55,North,Chandigarh,Toys,Board Game,5,1497.89,20,5991.56,Credit Card,0.0,3,5,No
+ORD00950,2024-09-17,CUST0258,Priya Iyer,Female,24,East,Kolkata,Home & Kitchen,Table Lamp,1,4377.36,0,4377.36,UPI,0.0,8,5,Yes
+ORD00806,2024-09-17,CUST0316,Kavya Das,Male,60,South,Chennai,Toys,Building Blocks,2,2060.78,5,3915.48,Credit Card,0.0,10,5,No
+ORD00739,2024-09-17,CUST0352,Kabir Patel,Male,35,South,Chennai,Toys,Board Game,2,443.17,0,886.34,UPI,35.78,2,3,Yes
+ORD00189,2024-09-19,CUST0243,Aditya Mehta,Female,43,East,Kolkata,Books,Comic Book,2,398.09,10,716.56,Debit Card,34.65,5,3,No
+ORD00903,2024-09-20,CUST0214,Kavya Singh,Male,57,East,Patna,Grocery,Snacks Combo,4,1116.84,5,4243.99,Credit Card,0.0,2,5,No
+ORD00304,2024-09-20,CUST0160,Diya Patel,Male,58,East,Patna,Home & Kitchen,Table Lamp,5,5775.53,15,24546.0,Debit Card,0.0,7,2,No
+ORD00922,2024-09-20,CUST0050,Karan Das,Female,31,Central,Nagpur,Home & Kitchen,Bed Sheet Set,3,4302.05,10,11615.54,UPI,0.0,6,4,No
+ORD00409,2024-09-21,CUST0281,Zoya Nair,Female,45,West,Mumbai,Clothing,Jacket,2,2585.64,0,5171.28,UPI,0.0,2,4,No
+ORD00572,2024-09-24,CUST0131,Rahul Verma,Male,54,South,Hyderabad,Beauty,Lipstick,3,2393.4,5,6821.19,Credit Card,0.0,10,5,No
+ORD00146,2024-09-24,CUST0340,Zoya Gupta,Female,24,West,Ahmedabad,Clothing,Jeans,1,871.64,0,871.64,UPI,48.62,5,2,No
+ORD00366,2024-09-24,CUST0033,Riya Sharma,Female,19,West,Pune,Clothing,T-Shirt,2,650.21,0,1300.42,Credit Card,0.0,9,4,No
+ORD00990,2024-09-24,CUST0027,Aditya Nair,Other,49,West,Ahmedabad,Clothing,Sneakers,1,2827.6,10,2544.84,Credit Card,0.0,7,4,No
+ORD00311,2024-09-25,CUST0206,Zoya Verma,Male,60,North,Lucknow,Beauty,Lipstick,3,2342.19,0,7026.57,Net Banking,0.0,9,4,No
+ORD00759,2024-09-26,CUST0302,Neha Iyer,Female,54,North,Chandigarh,Beauty,Shampoo,2,735.84,15,1250.93,Credit Card,0.0,9,3,No
+ORD00062,2024-09-26,CUST0081,Rohan Gupta,Male,52,West,Pune,Toys,Building Blocks,2,942.17,5,1790.12,Net Banking,0.0,5,5,No
+ORD00063,2024-09-27,CUST0215,Vivaan Mehta,Female,57,South,Hyderabad,Sports,Yoga Mat,5,5265.78,15,22379.56,Debit Card,0.0,2,5,No
+ORD00003,2024-09-27,CUST0113,Zoya Verma,Female,50,East,Patna,Sports,Dumbbells,3,2780.02,15,7089.05,Credit Card,0.0,2,5,No
+ORD00327,2024-09-28,CUST0365,Rohan Das,Female,64,Central,Nagpur,Clothing,Jacket,5,551.18,10,2480.31,Credit Card,0.0,4,4,No
+ORD00669,2024-09-29,CUST0171,Diya Singh,Male,49,Central,Nagpur,Home & Kitchen,Table Lamp,3,4267.93,0,12803.79,Net Banking,0.0,5,1,No
+ORD00399,2024-09-29,CUST0262,Sara Verma,Female,52,East,Bhubaneswar,Electronics,Laptop,2,13827.5,5,26272.25,UPI,0.0,4,3,No
+ORD00039,2024-09-30,CUST0131,Meera Nair,Male,26,North,Lucknow,Beauty,Sunscreen,3,552.61,0,1657.83,Credit Card,0.0,4,4,No
+ORD00662,2024-09-30,CUST0332,Vivaan Das,Male,31,West,Ahmedabad,Electronics,Bluetooth Speaker,5,20806.81,10,93630.64,UPI,0.0,2,5,No
+ORD00221,2024-10-03,CUST0269,Arjun Nair,Female,35,South,Chennai,Home & Kitchen,Bed Sheet Set,1,2224.98,0,2224.98,UPI,0.0,1,4,Yes
+ORD00387,2024-10-03,CUST0084,Neha Das,Female,39,North,Delhi,Home & Kitchen,Table Lamp,3,2740.63,5,7810.8,Credit Card,0.0,4,4,No
+ORD00022,2024-10-03,CUST0244,Rahul Nair,Female,30,East,Kolkata,Clothing,Jeans,2,1603.81,20,2566.1,Credit Card,0.0,6,5,No
+ORD00699,2024-10-03,CUST0035,Aarav Singh,Other,52,South,Bengaluru,Clothing,Jacket,1,2295.28,5,2180.52,Debit Card,0.0,8,5,No
+ORD00239,2024-10-03,CUST0170,Ananya Gupta,Female,39,South,Bengaluru,Home & Kitchen,Table Lamp,3,3316.57,10,8954.74,Debit Card,0.0,6,5,No
+ORD00969,2024-10-04,CUST0042,Kavya Gupta,Female,43,North,Chandigarh,Beauty,Sunscreen,3,2343.2,0,7029.6,Net Banking,0.0,7,4,No
+ORD00397,2024-10-05,CUST0357,Rahul Sharma,Female,54,West,Pune,Toys,Action Figure,5,1377.65,10,6199.42,UPI,0.0,2,4,No
+ORD00168,2024-10-06,CUST0380,Meera Mehta,Female,56,West,Pune,Beauty,Lipstick,1,2153.77,0,2153.77,Credit Card,0.0,7,4,No
+ORD00257,2024-10-06,CUST0081,Rohan Mehta,Male,22,East,Bhubaneswar,Electronics,Bluetooth Speaker,5,13951.97,20,55807.88,Credit Card,0.0,10,5,No
+ORD00957,2024-10-06,CUST0042,Ananya Sharma,Female,53,South,Chennai,Home & Kitchen,Non-stick Pan,1,4017.33,10,3615.6,Debit Card,0.0,8,4,No
+ORD00615,2024-10-07,CUST0021,Aman Verma,Male,32,Central,Bhopal,Home & Kitchen,Bed Sheet Set,3,2013.99,15,5135.67,Debit Card,0.0,5,4,No
+ORD00966,2024-10-07,CUST0068,Meera Verma,Female,33,West,Pune,Sports,Yoga Mat,4,1493.05,10,5374.98,UPI,0.0,10,1,No
+ORD00692,2024-10-08,CUST0130,Karan Singh,Female,28,West,Pune,Clothing,Jacket,3,2471.35,5,7043.35,UPI,0.0,3,4,Yes
+ORD00539,2024-10-08,CUST0297,Neha Reddy,Other,21,North,Lucknow,Sports,Cricket Bat,2,5698.79,10,10257.82,Cash on Delivery,0.0,9,5,No
+ORD00132,2024-10-09,CUST0379,Kavya Das,Male,24,West,Ahmedabad,Beauty,Sunscreen,5,1047.6,0,5238.0,UPI,0.0,2,4,No
+ORD00814,2024-10-09,CUST0110,Aditya Verma,Female,33,North,Chandigarh,Home & Kitchen,Bed Sheet Set,1,2925.06,10,2632.55,Cash on Delivery,0.0,7,3,Yes
+ORD00236,2024-10-09,CUST0195,Karan Patel,Male,51,West,Pune,Electronics,Wireless Earbuds,2,23804.33,10,42847.79,Net Banking,0.0,3,5,No
+ORD00240,2024-10-10,CUST0009,Kavya Patel,Female,19,West,Ahmedabad,Electronics,Bluetooth Speaker,2,7299.08,5,13868.25,UPI,0.0,1,1,No
+ORD00370,2024-10-11,CUST0058,Kavya Iyer,Male,29,East,Patna,Home & Kitchen,Non-stick Pan,4,3946.39,20,12628.45,Debit Card,0.0,9,5,No
+ORD00335,2024-10-11,CUST0335,Zoya Das,Female,45,South,Bengaluru,Clothing,Jeans,3,1336.66,0,4009.98,Credit Card,0.0,10,4,No
+ORD00869,2024-10-11,CUST0146,Ishaan Patel,Male,28,Central,Nagpur,Beauty,Lipstick,4,2431.51,15,8267.13,UPI,0.0,2,4,No
+ORD00887,2024-10-11,CUST0036,Rahul Patel,Other,20,East,Bhubaneswar,Grocery,Rice 5kg,3,489.07,25,1100.41,Debit Card,0.0,6,3,No
+ORD00941,2024-10-11,CUST0150,Isha Iyer,Other,36,Central,Bhopal,Books,Comic Book,5,239.14,10,1076.13,UPI,0.0,10,3,Yes
+ORD00891,2024-10-12,CUST0310,Zoya Sharma,Female,52,South,Chennai,Home & Kitchen,Table Lamp,2,3437.21,15,5843.26,UPI,0.0,3,3,Yes
+ORD00988,2024-10-13,CUST0130,Ananya Nair,Male,18,South,Bengaluru,Grocery,Cooking Oil 1L,2,713.64,0,1427.28,Credit Card,0.0,2,5,No
+ORD00272,2024-10-14,CUST0237,Neha Sharma,Male,46,East,Patna,Books,Self-Help Book,1,765.35,0,765.35,UPI,85.26,4,5,No
+ORD00927,2024-10-14,CUST0167,Aditya Nair,Female,36,Central,Bhopal,Clothing,Jeans,3,2018.21,5,5751.9,Cash on Delivery,0.0,10,5,No
+ORD00087,2024-10-15,CUST0137,Aman Reddy,Male,63,South,Chennai,Electronics,Smartphone,3,19067.92,5,54343.57,UPI,0.0,3,2,No
+ORD00346,2024-10-15,CUST0012,Rahul Nair,Male,50,South,Bengaluru,Books,Fiction Novel,4,667.47,0,2669.88,Credit Card,0.0,9,4,No
+ORD00787,2024-10-15,CUST0132,Isha Reddy,Male,53,West,Ahmedabad,Clothing,Sneakers,5,1672.44,5,7944.09,Credit Card,0.0,3,5,No
+ORD00697,2024-10-15,CUST0001,Vivaan Reddy,Male,58,North,Chandigarh,Beauty,Face Wash,1,1349.0,15,1146.65,Debit Card,0.0,6,5,No
+ORD00795,2024-10-15,CUST0331,Riya Gupta,Female,50,South,Chennai,Home & Kitchen,Non-stick Pan,2,2545.37,15,4327.13,Debit Card,0.0,9,5,No
+ORD00760,2024-10-17,CUST0289,Aman Nair,Female,33,Central,Raipur,Sports,Football,1,2031.63,10,1828.47,Credit Card,0.0,1,3,No
+ORD00996,2024-10-18,CUST0050,Aman Singh,Male,51,North,Delhi,Home & Kitchen,Bed Sheet Set,4,2057.19,0,8228.76,Debit Card,0.0,8,4,No
+ORD00813,2024-10-18,CUST0355,Meera Iyer,Female,23,South,Chennai,Clothing,Kurta,1,307.11,10,276.4,Cash on Delivery,46.29,6,2,No
+ORD00167,2024-10-20,CUST0061,Rohan Patel,Male,34,East,Patna,Electronics,Wireless Earbuds,3,23124.47,0,69373.41,UPI,0.0,1,3,No
+ORD00771,2024-10-21,CUST0192,Vivaan Gupta,Male,34,North,Lucknow,Clothing,Sneakers,3,1124.7,10,3036.69,UPI,0.0,4,4,No
+ORD00770,2024-10-22,CUST0220,Ishaan Das,Female,23,South,Chennai,Sports,Football,2,602.25,5,1144.27,UPI,0.0,8,5,No
+ORD00837,2024-10-22,CUST0364,Rahul Singh,Male,24,Central,Nagpur,Clothing,T-Shirt,4,673.62,5,2559.76,UPI,0.0,6,4,No
+ORD00755,2024-10-22,CUST0369,Diya Mehta,Female,37,North,Lucknow,Sports,Yoga Mat,4,4841.72,25,14525.16,Credit Card,0.0,5,3,No
+ORD01000,2024-10-22,CUST0058,Aarav Iyer,Female,34,South,Chennai,Sports,Dumbbells,4,5835.58,5,22175.2,Debit Card,0.0,9,5,No
+ORD00067,2024-10-22,CUST0025,Aditya Reddy,Female,28,West,Ahmedabad,Home & Kitchen,Bed Sheet Set,5,1881.74,10,8467.83,Debit Card,0.0,6,2,No
+ORD00838,2024-10-23,CUST0379,Meera Mehta,Male,57,South,Chennai,Toys,Action Figure,4,1920.77,20,6146.46,Credit Card,0.0,9,4,No
+ORD00188,2024-10-24,CUST0373,Karan Mehta,Male,40,North,Chandigarh,Toys,Action Figure,2,1280.64,10,2305.15,Debit Card,0.0,8,3,No
+ORD00724,2024-10-26,CUST0340,Neha Iyer,Female,58,South,Hyderabad,Home & Kitchen,Non-stick Pan,3,5657.0,20,13576.8,Credit Card,0.0,2,4,No
+ORD00456,2024-10-27,CUST0072,Aman Verma,Female,38,North,Delhi,Electronics,Smartphone,1,21522.1,5,20446.0,Net Banking,0.0,6,4,No
+ORD00260,2024-10-28,CUST0301,Rohan Patel,Female,59,South,Hyderabad,Clothing,Jeans,4,1639.4,0,6557.6,Debit Card,0.0,3,5,No
+ORD00821,2024-10-28,CUST0304,Ananya Singh,Female,30,North,Chandigarh,Sports,Dumbbells,2,4001.5,25,6002.25,Credit Card,0.0,3,5,No
+ORD00373,2024-10-28,CUST0285,Neha Das,Male,64,Central,Nagpur,Books,Biography,4,372.33,5,1414.85,UPI,0.0,1,4,No
+ORD00647,2024-10-29,CUST0163,Zoya Sharma,Female,35,Central,Bhopal,Clothing,Kurta,1,804.18,0,804.18,Net Banking,37.08,2,4,No
+ORD00577,2024-10-29,CUST0207,Diya Mehta,Female,40,North,Delhi,Beauty,Shampoo,2,1242.83,10,2237.09,Credit Card,0.0,1,5,No
+ORD00193,2024-10-30,CUST0226,Kavya Iyer,Female,61,South,Hyderabad,Electronics,Wireless Earbuds,3,10456.78,15,26664.79,Net Banking,0.0,6,5,No
+ORD00888,2024-10-31,CUST0084,Aarav Sharma,Male,36,East,Patna,Electronics,Bluetooth Speaker,2,10305.41,10,18549.74,UPI,0.0,3,3,No
+ORD00499,2024-10-31,CUST0359,Sara Sharma,Female,36,North,Delhi,Clothing,T-Shirt,4,935.6,10,3368.16,UPI,0.0,3,5,No
+ORD00301,2024-10-31,CUST0031,Rohan Gupta,Female,24,South,Hyderabad,Beauty,Lipstick,4,2117.46,0,8469.84,Credit Card,0.0,7,1,No
+ORD00584,2024-11-01,CUST0159,Arjun Patel,Male,31,East,Kolkata,Electronics,Bluetooth Speaker,1,22102.09,0,22102.09,UPI,0.0,9,5,No
+ORD00571,2024-11-01,CUST0059,Meera Mehta,Male,29,Central,Nagpur,Electronics,Bluetooth Speaker,5,20479.01,0,102395.05,UPI,0.0,8,2,No
+ORD00589,2024-11-03,CUST0364,Isha Verma,Male,48,West,Mumbai,Clothing,Jeans,3,1958.3,15,4993.66,UPI,0.0,8,3,No
+ORD00847,2024-11-04,CUST0292,Neha Das,Female,43,North,Chandigarh,Books,Cookbook,1,157.01,0,157.01,Debit Card,89.98,6,3,No
+ORD00016,2024-11-04,CUST0289,Rohan Iyer,Male,36,South,Chennai,Beauty,Perfume,2,2468.07,0,4936.14,Credit Card,0.0,9,3,No
+ORD00657,2024-11-07,CUST0118,Kavya Gupta,Male,51,Central,Bhopal,Beauty,Sunscreen,3,421.84,5,1202.24,Credit Card,0.0,1,5,No
+ORD00851,2024-11-08,CUST0324,Priya Singh,Male,29,South,Chennai,Clothing,Sneakers,3,1016.5,5,2897.02,Net Banking,0.0,7,5,No
+ORD00915,2024-11-08,CUST0152,Zoya Singh,Female,24,South,Chennai,Electronics,Wireless Earbuds,4,24670.45,15,83879.53,Credit Card,0.0,4,4,No
+ORD00025,2024-11-09,CUST0201,Aarav Singh,Male,64,Central,Bhopal,Sports,Dumbbells,3,3717.13,0,11151.39,UPI,0.0,9,3,Yes
+ORD00299,2024-11-09,CUST0314,Ananya Iyer,Female,24,West,Ahmedabad,Electronics,Smartphone,3,23399.38,0,70198.14,Credit Card,0.0,4,5,No
+ORD00695,2024-11-10,CUST0282,Zoya Nair,Female,53,North,Lucknow,Clothing,Jeans,4,1260.18,15,4284.61,UPI,0.0,5,4,Yes
+ORD00516,2024-11-11,CUST0041,Aman Das,Male,62,West,Mumbai,Grocery,Spice Set,4,649.41,0,2597.64,Debit Card,0.0,6,3,No
+ORD00041,2024-11-11,CUST0108,Karan Das,Male,36,Central,Raipur,Grocery,Tea Pack,1,762.58,5,724.45,Debit Card,64.92,8,5,No
+ORD00748,2024-11-13,CUST0218,Aman Mehta,Male,19,East,Patna,Sports,Football,4,4158.06,20,13305.79,Net Banking,0.0,6,4,Yes
+ORD00885,2024-11-13,CUST0241,Riya Gupta,Male,63,North,Chandigarh,Beauty,Face Wash,3,1087.91,15,2774.17,Net Banking,0.0,4,4,Yes
+ORD00137,2024-11-13,CUST0245,Arjun Reddy,Male,61,South,Hyderabad,Grocery,Snacks Combo,1,470.02,0,470.02,Credit Card,75.22,8,3,No
+ORD00744,2024-11-14,CUST0290,Aditya Patel,Other,55,South,Chennai,Beauty,Face Wash,1,193.53,15,164.5,UPI,102.96,6,4,No
+ORD00693,2024-11-15,CUST0293,Rahul Sharma,Male,59,Central,Raipur,Clothing,Sneakers,5,787.77,0,3938.85,Debit Card,0.0,2,3,No
+ORD00756,2024-11-15,CUST0076,Diya Iyer,Male,38,Central,Raipur,Electronics,Laptop,3,5654.92,10,15268.28,Net Banking,0.0,7,5,No
+ORD00734,2024-11-15,CUST0008,Priya Mehta,Male,32,Central,Raipur,Beauty,Sunscreen,3,2199.68,10,5939.14,Debit Card,0.0,5,4,No
+ORD00743,2024-11-16,CUST0175,Isha Iyer,Female,42,Central,Bhopal,Grocery,Spice Set,4,1128.71,5,4289.1,UPI,0.0,2,4,No
+ORD00288,2024-11-16,CUST0345,Ishaan Iyer,Male,38,South,Hyderabad,Electronics,Bluetooth Speaker,3,10670.82,5,30411.84,Net Banking,0.0,8,1,No
+ORD00712,2024-11-17,CUST0251,Ishaan Mehta,Male,31,West,Ahmedabad,Electronics,Smartphone,4,19529.25,0,78117.0,UPI,0.0,8,5,No
+ORD00271,2024-11-18,CUST0347,Ananya Nair,Female,45,South,Bengaluru,Electronics,Wireless Earbuds,4,24032.29,20,76903.33,Debit Card,0.0,9,4,No
+ORD00268,2024-11-18,CUST0040,Aarav Sharma,Female,20,North,Chandigarh,Home & Kitchen,Table Lamp,2,3972.41,10,7150.34,Debit Card,0.0,1,4,No
+ORD00829,2024-11-19,CUST0293,Rohan Singh,Female,40,West,Pune,Books,Cookbook,5,685.57,10,3085.07,Debit Card,0.0,3,5,No
+ORD00809,2024-11-19,CUST0224,Rohan Sharma,Male,45,East,Patna,Electronics,Laptop,4,18118.38,0,72473.52,Credit Card,0.0,5,5,No
+ORD00355,2024-11-20,CUST0192,Karan Sharma,Male,41,Central,Nagpur,Clothing,Sneakers,4,838.33,25,2514.99,Debit Card,0.0,6,2,No
+ORD00175,2024-11-21,CUST0062,Meera Reddy,Male,47,East,Kolkata,Home & Kitchen,Air Fryer,3,570.78,10,1541.11,UPI,0.0,9,4,No
+ORD00725,2024-11-21,CUST0151,Kabir Patel,Male,51,Central,Bhopal,Sports,Football,3,5861.8,0,17585.4,Net Banking,0.0,2,2,No
+ORD00881,2024-11-22,CUST0397,Rohan Patel,Female,31,East,Bhubaneswar,Grocery,Spice Set,5,969.1,0,4845.5,Cash on Delivery,0.0,3,5,No
+ORD00454,2024-11-22,CUST0205,Arjun Singh,Male,62,North,Delhi,Toys,Remote Car,2,2186.98,20,3499.17,Credit Card,0.0,6,4,No
+ORD00917,2024-11-23,CUST0049,Vivaan Das,Female,32,Central,Raipur,Clothing,T-Shirt,5,605.39,10,2724.26,Cash on Delivery,0.0,7,3,No
+ORD00745,2024-11-24,CUST0193,Zoya Reddy,Male,31,North,Lucknow,Sports,Dumbbells,4,3670.88,15,12480.99,Debit Card,0.0,3,1,No
+ORD00601,2024-11-25,CUST0066,Priya Verma,Male,20,South,Hyderabad,Sports,Dumbbells,3,5282.44,10,14262.59,UPI,0.0,7,1,No
+ORD00508,2024-11-25,CUST0317,Kavya Nair,Female,50,West,Ahmedabad,Toys,Remote Car,3,876.21,0,2628.63,Debit Card,0.0,8,3,No
+ORD00936,2024-11-25,CUST0108,Riya Reddy,Male,58,East,Patna,Grocery,Tea Pack,1,820.62,10,738.56,Credit Card,39.97,5,2,No
+ORD00010,2024-11-26,CUST0055,Rahul Mehta,Female,37,North,Delhi,Home & Kitchen,Non-stick Pan,4,4630.45,10,16669.62,UPI,0.0,7,5,No
+ORD00123,2024-11-26,CUST0170,Riya Mehta,Male,42,West,Mumbai,Clothing,Kurta,4,580.19,0,2320.76,UPI,0.0,2,4,No
+ORD00750,2024-11-29,CUST0145,Zoya Gupta,Male,54,West,Pune,Beauty,Face Wash,5,460.58,20,1842.32,UPI,0.0,9,5,No
+ORD00593,2024-11-30,CUST0050,Kavya Verma,Female,62,Central,Raipur,Home & Kitchen,Air Fryer,5,431.54,0,2157.7,Debit Card,0.0,2,3,No
+ORD00586,2024-11-30,CUST0293,Isha Sharma,Female,22,Central,Raipur,Sports,Yoga Mat,1,1115.86,5,1060.07,Net Banking,0.0,5,4,No
+ORD00358,2024-12-01,CUST0204,Priya Nair,Other,62,West,Mumbai,Toys,Action Figure,3,1657.13,0,4971.39,UPI,0.0,8,4,No
+ORD00642,2024-12-02,CUST0145,Rohan Sharma,Female,51,North,Lucknow,Grocery,Cooking Oil 1L,2,573.76,5,1090.14,Net Banking,0.0,4,5,No
+ORD00217,2024-12-03,CUST0216,Rahul Reddy,Female,32,South,Hyderabad,Electronics,Smartwatch,2,23627.82,0,47255.64,UPI,0.0,5,4,No
+ORD00184,2024-12-03,CUST0148,Karan Gupta,Male,43,North,Lucknow,Electronics,Wireless Earbuds,4,19271.5,5,73231.7,Credit Card,0.0,7,4,Yes
+ORD00068,2024-12-03,CUST0089,Isha Gupta,Male,56,North,Lucknow,Sports,Cricket Bat,2,4300.16,10,7740.29,UPI,0.0,5,2,No
+ORD00448,2024-12-04,CUST0117,Diya Reddy,Male,24,South,Hyderabad,Grocery,Tea Pack,2,686.49,10,1235.68,Credit Card,0.0,4,3,No
+ORD00045,2024-12-05,CUST0012,Aman Iyer,Male,48,Central,Nagpur,Clothing,T-Shirt,2,1351.02,20,2161.63,Credit Card,0.0,1,3,No
+ORD00122,2024-12-05,CUST0227,Ananya Gupta,Male,40,West,Pune,Beauty,Sunscreen,2,324.48,0,648.96,Cash on Delivery,86.19,1,4,No
+ORD00345,2024-12-06,CUST0017,Sara Das,Other,45,West,Pune,Clothing,Sneakers,5,1639.79,15,6969.11,Debit Card,0.0,8,4,Yes
+ORD00451,2024-12-07,CUST0072,Ananya Mehta,Female,23,Central,Raipur,Toys,Action Figure,5,334.08,20,1336.32,Debit Card,0.0,7,5,No
+ORD00401,2024-12-07,CUST0387,Rohan Gupta,Male,52,South,Hyderabad,Clothing,T-Shirt,3,2861.5,5,8155.28,Credit Card,0.0,3,5,No
+ORD00300,2024-12-07,CUST0249,Aman Gupta,Female,32,Central,Raipur,Home & Kitchen,Mixer Grinder,5,4934.82,20,19739.28,UPI,0.0,6,4,No
+ORD00986,2024-12-07,CUST0049,Sara Mehta,Female,24,Central,Raipur,Toys,Remote Car,1,1476.06,20,1180.85,Net Banking,0.0,2,2,Yes
+ORD00877,2024-12-07,CUST0351,Karan Iyer,Female,47,Central,Raipur,Toys,Puzzle Set,4,1961.86,5,7455.07,Credit Card,0.0,9,5,No
+ORD00079,2024-12-09,CUST0282,Kavya Singh,Female,41,South,Bengaluru,Beauty,Perfume,4,796.2,25,2388.6,Credit Card,0.0,5,5,No
+ORD00017,2024-12-09,CUST0250,Diya Patel,Female,55,Central,Nagpur,Clothing,Sneakers,2,2277.18,5,4326.64,Credit Card,0.0,8,5,No
+ORD00044,2024-12-11,CUST0354,Vivaan Gupta,Female,32,East,Bhubaneswar,Home & Kitchen,Non-stick Pan,3,5403.79,10,14590.23,Credit Card,0.0,8,3,No
+ORD00841,2024-12-11,CUST0336,Neha Iyer,Female,18,East,Kolkata,Clothing,T-Shirt,3,2314.89,5,6597.44,Debit Card,0.0,3,4,Yes
+ORD00179,2024-12-11,CUST0199,Karan Iyer,Male,61,Central,Bhopal,Home & Kitchen,Non-stick Pan,5,2768.06,10,12456.27,Debit Card,0.0,5,1,No
+ORD00820,2024-12-11,CUST0328,Meera Patel,Male,35,West,Mumbai,Sports,Running Shoes,3,2043.51,15,5210.95,Debit Card,0.0,2,4,No
+ORD00191,2024-12-11,CUST0330,Diya Singh,Male,23,Central,Nagpur,Toys,Remote Car,5,957.51,0,4787.55,UPI,0.0,9,3,No
+ORD00316,2024-12-11,CUST0013,Aarav Singh,Female,29,Central,Raipur,Beauty,Face Wash,2,1520.09,10,2736.16,Debit Card,0.0,4,1,No
+ORD00629,2024-12-11,CUST0293,Aman Patel,Female,57,West,Mumbai,Electronics,Bluetooth Speaker,5,23526.43,20,94105.72,Credit Card,0.0,7,1,No
+ORD00860,2024-12-12,CUST0027,Aarav Sharma,Other,41,Central,Raipur,Books,Self-Help Book,5,726.35,10,3268.58,Credit Card,0.0,7,4,No
+ORD00125,2024-12-13,CUST0251,Diya Mehta,Female,24,South,Chennai,Books,Cookbook,4,179.16,0,716.64,Debit Card,45.71,8,4,No
+ORD00514,2024-12-13,CUST0359,Rohan Gupta,Male,51,West,Mumbai,Electronics,Smartwatch,1,13742.18,10,12367.96,UPI,0.0,8,3,No
+ORD00564,2024-12-13,CUST0082,Neha Sharma,Female,28,Central,Raipur,Clothing,Kurta,3,2652.43,5,7559.43,Debit Card,0.0,5,5,No
+ORD00477,2024-12-13,CUST0377,Sara Sharma,Female,31,Central,Nagpur,Home & Kitchen,Air Fryer,5,4772.4,5,22668.9,Cash on Delivery,0.0,10,1,No
+ORD00258,2024-12-14,CUST0114,Aman Reddy,Male,40,South,Chennai,Books,Biography,5,522.87,0,2614.35,UPI,0.0,1,4,No
+ORD00757,2024-12-14,CUST0328,Priya Sharma,Female,39,East,Kolkata,Beauty,Sunscreen,4,825.23,20,2640.74,Debit Card,0.0,9,5,Yes
+ORD00177,2024-12-14,CUST0226,Vivaan Das,Male,28,South,Chennai,Grocery,Tea Pack,5,1072.98,20,4291.92,Credit Card,0.0,1,1,No
+ORD00913,2024-12-14,CUST0170,Karan Das,Male,24,North,Chandigarh,Electronics,Laptop,1,18679.08,0,18679.08,UPI,0.0,1,1,No
+ORD00702,2024-12-15,CUST0059,Ishaan Singh,Female,20,South,Hyderabad,Books,Biography,1,431.62,15,366.88,UPI,32.83,2,4,No
+ORD00704,2024-12-15,CUST0161,Isha Patel,Male,52,West,Pune,Toys,Action Figure,2,989.17,10,1780.51,Credit Card,0.0,10,5,No
+ORD00639,2024-12-15,CUST0130,Neha Nair,Female,24,East,Bhubaneswar,Beauty,Face Wash,3,1003.36,25,2257.56,Net Banking,0.0,9,4,No
+ORD00309,2024-12-15,CUST0356,Aman Mehta,Female,18,North,Chandigarh,Toys,Remote Car,5,1578.38,5,7497.3,UPI,0.0,2,3,No
+ORD00294,2024-12-19,CUST0188,Neha Verma,Female,30,East,Kolkata,Books,Fiction Novel,4,150.04,20,480.13,UPI,85.26,2,4,No
+ORD00980,2024-12-21,CUST0136,Vivaan Mehta,Female,24,Central,Nagpur,Beauty,Shampoo,2,643.18,0,1286.36,UPI,0.0,6,3,Yes
+ORD00828,2024-12-21,CUST0304,Priya Das,Female,35,North,Lucknow,Books,Biography,5,496.75,0,2483.75,Net Banking,0.0,1,5,No
+ORD00348,2024-12-22,CUST0374,Zoya Gupta,Male,63,South,Chennai,Books,Fiction Novel,4,671.62,0,2686.48,Net Banking,0.0,6,3,No
+ORD00509,2024-12-23,CUST0123,Sara Mehta,Male,51,West,Pune,Electronics,Smartwatch,2,14349.41,0,28698.82,Net Banking,0.0,10,4,No
+ORD00967,2024-12-24,CUST0218,Kabir Gupta,Male,31,Central,Bhopal,Clothing,Jeans,3,2592.39,20,6221.74,Net Banking,0.0,2,1,Yes
+ORD00134,2024-12-24,CUST0302,Aman Mehta,Female,44,Central,Raipur,Grocery,Cooking Oil 1L,3,208.28,20,499.87,Debit Card,80.87,4,3,No
+ORD00880,2024-12-25,CUST0039,Riya Das,Female,55,West,Ahmedabad,Books,Comic Book,5,466.03,0,2330.15,Credit Card,0.0,6,4,No
+ORD00614,2024-12-25,CUST0040,Karan Iyer,Female,21,North,Chandigarh,Electronics,Smartphone,3,15537.78,10,41952.01,Credit Card,0.0,6,4,No
+ORD00474,2024-12-26,CUST0088,Aditya Patel,Male,23,West,Mumbai,Clothing,Kurta,1,2475.07,5,2351.32,Cash on Delivery,0.0,8,5,No
+ORD00875,2024-12-26,CUST0350,Diya Gupta,Male,18,North,Chandigarh,Beauty,Sunscreen,2,2467.17,5,4687.62,Credit Card,0.0,4,3,No
+ORD00995,2024-12-28,CUST0200,Neha Mehta,Male,43,North,Delhi,Clothing,Sneakers,1,796.91,15,677.37,UPI,115.83,10,5,No
+ORD00822,2024-12-28,CUST0117,Kabir Reddy,Female,54,Central,Bhopal,Electronics,Bluetooth Speaker,4,12872.19,0,51488.76,Debit Card,0.0,1,3,No
+ORD00660,2024-12-28,CUST0093,Arjun Verma,Female,28,East,Bhubaneswar,Toys,Remote Car,3,1666.25,10,4498.88,UPI,0.0,6,5,No
+ORD00956,2024-12-29,CUST0323,Arjun Patel,Female,32,West,Pune,Electronics,Wireless Earbuds,1,12991.32,0,12991.32,Cash on Delivery,0.0,4,5,No
+ORD00234,2024-12-30,CUST0029,Isha Nair,Male,35,South,Hyderabad,Beauty,Lipstick,5,1562.54,15,6640.8,Debit Card,0.0,3,4,No
+ORD00655,2024-12-30,CUST0010,Isha Gupta,Male,28,Central,Nagpur,Electronics,Smartphone,2,12180.03,0,24360.06,UPI,0.0,4,5,Yes
+ORD00450,2024-12-30,CUST0344,Arjun Mehta,Male,44,West,Mumbai,Clothing,Sneakers,3,2356.71,15,6009.61,Net Banking,0.0,8,5,No
+ORD00413,2025-01-01,CUST0271,Diya Reddy,Female,25,Central,Bhopal,Home & Kitchen,Non-stick Pan,1,1813.52,20,1450.82,Cash on Delivery,0.0,3,3,No
+ORD00047,2025-01-01,CUST0101,Vivaan Das,Female,28,South,Hyderabad,Home & Kitchen,Bed Sheet Set,4,2989.22,20,9565.5,UPI,0.0,7,3,No
+ORD00689,2025-01-03,CUST0251,Sara Das,Male,61,West,Pune,Beauty,Face Wash,3,489.61,5,1395.39,Net Banking,0.0,2,4,No
+ORD00395,2025-01-03,CUST0021,Isha Nair,Female,36,West,Pune,Books,Biography,5,453.08,10,2038.86,Debit Card,0.0,10,3,No
+ORD00482,2025-01-03,CUST0086,Sara Verma,Male,50,East,Patna,Beauty,Shampoo,4,729.72,5,2772.94,Debit Card,0.0,4,5,No
+ORD00312,2025-01-04,CUST0077,Ananya Gupta,Female,33,West,Mumbai,Sports,Dumbbells,1,885.85,0,885.85,Net Banking,31.13,7,3,No
+ORD00845,2025-01-05,CUST0399,Neha Sharma,Male,46,West,Mumbai,Sports,Running Shoes,4,2700.69,0,10802.76,UPI,0.0,9,4,No
+ORD00896,2025-01-05,CUST0362,Rahul Das,Male,54,East,Patna,Beauty,Lipstick,2,197.03,5,374.36,UPI,62.33,9,1,No
+ORD00997,2025-01-05,CUST0067,Aditya Iyer,Male,47,Central,Bhopal,Electronics,Smartwatch,4,18152.56,20,58088.19,UPI,0.0,8,1,No
+ORD00253,2025-01-07,CUST0037,Priya Singh,Male,26,West,Pune,Beauty,Lipstick,2,984.56,15,1673.75,Debit Card,0.0,4,4,Yes
+ORD00511,2025-01-07,CUST0009,Kabir Reddy,Male,61,Central,Bhopal,Sports,Yoga Mat,3,1586.93,25,3570.59,Net Banking,0.0,10,3,No
+ORD00013,2025-01-07,CUST0246,Karan Gupta,Male,26,South,Chennai,Electronics,Laptop,1,16239.68,15,13803.73,Debit Card,0.0,9,4,No
+ORD00504,2025-01-07,CUST0106,Aarav Iyer,Female,26,Central,Bhopal,Beauty,Sunscreen,1,1232.33,10,1109.1,UPI,0.0,8,5,No
+ORD00612,2025-01-08,CUST0237,Meera Mehta,Female,41,West,Ahmedabad,Sports,Yoga Mat,2,3870.3,5,7353.57,Net Banking,0.0,7,2,No
+ORD00533,2025-01-08,CUST0390,Riya Sharma,Female,21,North,Delhi,Clothing,Jacket,5,1070.59,5,5085.3,Credit Card,0.0,7,5,Yes
+ORD00140,2025-01-08,CUST0272,Priya Sharma,Female,34,West,Ahmedabad,Home & Kitchen,Table Lamp,5,5066.34,20,20265.36,UPI,0.0,6,1,Yes
+ORD00230,2025-01-09,CUST0267,Ishaan Singh,Other,61,East,Kolkata,Beauty,Shampoo,2,2253.41,15,3830.8,UPI,0.0,8,3,No
+ORD00751,2025-01-10,CUST0026,Vivaan Sharma,Female,31,East,Bhubaneswar,Electronics,Laptop,3,9908.58,0,29725.74,Credit Card,0.0,7,5,No
+ORD00385,2025-01-10,CUST0130,Kabir Reddy,Female,18,Central,Raipur,Home & Kitchen,Mixer Grinder,3,532.81,5,1518.51,Net Banking,0.0,7,5,No
+ORD00696,2025-01-11,CUST0285,Meera Das,Female,54,North,Chandigarh,Electronics,Bluetooth Speaker,5,19942.3,0,99711.5,UPI,0.0,9,5,No
+ORD00131,2025-01-11,CUST0227,Ishaan Iyer,Female,27,South,Chennai,Electronics,Smartphone,1,13326.86,15,11327.83,Debit Card,0.0,7,4,No
+ORD00985,2025-01-12,CUST0269,Vivaan Nair,Male,60,West,Pune,Clothing,Kurta,5,2245.79,0,11228.95,UPI,0.0,10,5,No
+ORD00833,2025-01-12,CUST0043,Rahul Nair,Other,20,North,Chandigarh,Books,Cookbook,5,765.77,5,3637.41,Credit Card,0.0,5,4,No
+ORD00763,2025-01-13,CUST0287,Ishaan Reddy,Female,33,East,Kolkata,Clothing,T-Shirt,1,2851.36,5,2708.79,Cash on Delivery,0.0,8,3,No
+ORD00088,2025-01-13,CUST0371,Aman Reddy,Female,28,East,Patna,Toys,Remote Car,2,1692.0,10,3045.6,UPI,0.0,7,5,No
+ORD00907,2025-01-14,CUST0009,Isha Das,Female,18,South,Hyderabad,Toys,Board Game,1,2005.23,5,1904.97,Credit Card,0.0,3,2,No
+ORD00072,2025-01-14,CUST0365,Neha Reddy,Female,43,Central,Raipur,Beauty,Lipstick,3,1704.58,10,4602.37,Credit Card,0.0,8,5,No
+ORD00363,2025-01-14,CUST0007,Zoya Sharma,Other,35,South,Bengaluru,Sports,Cricket Bat,3,2164.91,10,5845.26,Credit Card,0.0,1,4,No
+ORD00940,2025-01-15,CUST0149,Ananya Sharma,Female,23,West,Pune,Electronics,Wireless Earbuds,4,24891.5,0,99566.0,Net Banking,0.0,10,4,No
+ORD00411,2025-01-18,CUST0012,Riya Mehta,Female,62,North,Lucknow,Grocery,Spice Set,4,917.8,0,3671.2,Credit Card,0.0,9,4,Yes
+ORD00546,2025-01-19,CUST0397,Karan Das,Male,37,East,Kolkata,Electronics,Smartwatch,5,18108.73,5,86016.47,UPI,0.0,3,4,Yes
+ORD00130,2025-01-19,CUST0096,Aditya Sharma,Male,27,West,Ahmedabad,Beauty,Shampoo,2,868.1,0,1736.2,Debit Card,0.0,9,5,No
+ORD00156,2025-01-19,CUST0293,Sara Das,Female,49,South,Bengaluru,Grocery,Spice Set,2,658.74,25,988.11,Credit Card,44.39,5,5,Yes
+ORD00654,2025-01-20,CUST0395,Rahul Singh,Male,41,North,Delhi,Sports,Yoga Mat,1,557.47,20,445.98,Cash on Delivery,91.19,10,5,No
+ORD00148,2025-01-20,CUST0065,Aditya Mehta,Male,26,West,Mumbai,Electronics,Laptop,2,8454.27,0,16908.54,UPI,0.0,4,5,No
+ORD00945,2025-01-20,CUST0011,Kabir Nair,Female,50,East,Kolkata,Sports,Football,2,5918.69,10,10653.64,Credit Card,0.0,2,4,No
+ORD00020,2025-01-20,CUST0148,Aman Patel,Male,60,South,Bengaluru,Electronics,Bluetooth Speaker,2,6018.48,10,10833.26,Net Banking,0.0,10,5,Yes
+ORD00275,2025-01-20,CUST0216,Vivaan Sharma,Male,23,West,Ahmedabad,Home & Kitchen,Air Fryer,3,1917.39,5,5464.56,Debit Card,0.0,7,4,No
+ORD00856,2025-01-20,CUST0334,Kabir Iyer,Male,44,West,Ahmedabad,Books,Fiction Novel,1,849.58,0,849.58,Credit Card,63.47,4,4,Yes
+ORD00149,2025-01-21,CUST0177,Ananya Sharma,Female,52,West,Mumbai,Beauty,Sunscreen,4,2443.77,0,9775.08,Cash on Delivery,0.0,5,3,No
+ORD00476,2025-01-21,CUST0076,Isha Gupta,Male,28,North,Lucknow,Clothing,Jacket,5,1869.69,10,8413.61,Cash on Delivery,0.0,8,5,No
+ORD00040,2025-01-22,CUST0229,Aditya Singh,Female,37,North,Chandigarh,Home & Kitchen,Mixer Grinder,2,4138.57,0,8277.14,UPI,0.0,3,2,No
+ORD00054,2025-01-22,CUST0303,Arjun Reddy,Male,60,West,Ahmedabad,Clothing,T-Shirt,4,2813.18,0,11252.72,Cash on Delivery,0.0,8,5,No
+ORD00575,2025-01-23,CUST0035,Priya Gupta,Female,24,East,Kolkata,Grocery,Spice Set,2,653.63,15,1111.17,Credit Card,0.0,3,3,No
+ORD00525,2025-01-24,CUST0318,Arjun Gupta,Male,59,Central,Nagpur,Electronics,Smartwatch,4,13568.51,5,51560.34,UPI,0.0,5,4,No
+ORD00056,2025-01-24,CUST0318,Vivaan Iyer,Female,23,Central,Bhopal,Grocery,Snacks Combo,1,726.19,5,689.88,Cash on Delivery,94.97,9,4,Yes
+ORD00782,2025-01-25,CUST0159,Aarav Verma,Female,22,East,Patna,Toys,Remote Car,4,1533.93,15,5215.36,Credit Card,0.0,5,1,No
+ORD00912,2025-01-25,CUST0125,Rohan Verma,Male,40,Central,Bhopal,Home & Kitchen,Non-stick Pan,4,4822.17,0,19288.68,Credit Card,0.0,8,5,No
+ORD00085,2025-01-26,CUST0117,Ananya Reddy,Male,49,South,Bengaluru,Clothing,Jeans,3,2038.18,25,4585.9,Debit Card,0.0,7,3,Yes
+ORD00223,2025-01-26,CUST0381,Riya Mehta,Female,24,East,Patna,Electronics,Bluetooth Speaker,2,15387.94,0,30775.88,Cash on Delivery,0.0,10,1,Yes
+ORD00720,2025-01-26,CUST0223,Meera Gupta,Female,32,South,Hyderabad,Home & Kitchen,Table Lamp,2,984.48,5,1870.51,Cash on Delivery,0.0,3,4,No
+ORD00277,2025-01-27,CUST0336,Rohan Verma,Other,64,South,Chennai,Books,Self-Help Book,3,353.18,10,953.59,Net Banking,62.85,7,5,No
+ORD00320,2025-01-27,CUST0233,Kavya Nair,Male,63,North,Lucknow,Beauty,Shampoo,3,1095.57,10,2958.04,Credit Card,0.0,10,5,No
+ORD00105,2025-01-27,CUST0131,Sara Singh,Female,52,North,Delhi,Electronics,Smartwatch,1,3411.77,5,3241.18,Credit Card,0.0,7,4,No
+ORD00442,2025-01-27,CUST0340,Riya Singh,Female,61,West,Ahmedabad,Clothing,Kurta,1,870.41,15,739.85,UPI,39.5,5,3,Yes
+ORD00679,2025-01-28,CUST0165,Zoya Reddy,Male,20,North,Chandigarh,Sports,Football,3,773.59,0,2320.77,Credit Card,0.0,10,4,No
+ORD00388,2025-01-28,CUST0022,Aarav Patel,Male,40,West,Ahmedabad,Toys,Building Blocks,5,2368.7,5,11251.32,Credit Card,0.0,6,4,Yes
+ORD00948,2025-01-30,CUST0077,Aman Gupta,Female,43,East,Kolkata,Electronics,Wireless Earbuds,2,24796.58,5,47113.5,UPI,0.0,2,4,No
+ORD00405,2025-01-30,CUST0015,Neha Verma,Male,30,Central,Raipur,Toys,Action Figure,4,2369.88,0,9479.52,UPI,0.0,5,4,No
+ORD00823,2025-01-30,CUST0221,Karan Gupta,Female,60,East,Bhubaneswar,Grocery,Spice Set,1,320.9,0,320.9,Credit Card,36.51,9,2,No
+ORD00417,2025-01-30,CUST0060,Ananya Iyer,Female,43,North,Lucknow,Electronics,Smartphone,4,7209.76,25,21629.28,Credit Card,0.0,3,3,No
+ORD00371,2025-01-31,CUST0026,Diya Gupta,Female,64,West,Ahmedabad,Beauty,Face Wash,1,2055.19,15,1746.91,UPI,0.0,4,3,No
+ORD00402,2025-01-31,CUST0257,Zoya Sharma,Female,57,South,Chennai,Clothing,Jeans,1,2736.06,25,2052.04,Credit Card,0.0,6,4,No
+ORD00104,2025-02-01,CUST0098,Diya Reddy,Male,31,North,Chandigarh,Home & Kitchen,Mixer Grinder,1,5875.19,20,4700.15,UPI,0.0,4,2,No
+ORD00220,2025-02-01,CUST0227,Arjun Sharma,Female,61,South,Bengaluru,Toys,Board Game,5,1260.38,5,5986.8,Debit Card,0.0,9,5,No
+ORD00427,2025-02-01,CUST0387,Meera Sharma,Female,60,North,Chandigarh,Home & Kitchen,Air Fryer,5,1574.1,10,7083.45,UPI,0.0,9,2,No
+ORD00290,2025-02-03,CUST0170,Diya Reddy,Male,62,Central,Nagpur,Beauty,Lipstick,3,1738.93,5,4955.95,UPI,0.0,7,2,No
+ORD00992,2025-02-04,CUST0149,Aarav Nair,Male,56,East,Patna,Electronics,Bluetooth Speaker,4,17096.07,10,61545.85,Credit Card,0.0,5,5,No
+ORD00226,2025-02-04,CUST0068,Rohan Iyer,Male,61,West,Ahmedabad,Clothing,T-Shirt,2,2627.81,15,4467.28,Debit Card,0.0,2,5,No
+ORD00600,2025-02-04,CUST0228,Arjun Patel,Female,23,Central,Bhopal,Grocery,Rice 5kg,2,280.68,0,561.36,UPI,42.08,8,5,No
+ORD00576,2025-02-04,CUST0093,Riya Verma,Female,19,North,Chandigarh,Home & Kitchen,Bed Sheet Set,4,2416.8,10,8700.48,Net Banking,0.0,2,3,No
+ORD00166,2025-02-04,CUST0293,Ananya Das,Female,54,East,Kolkata,Electronics,Smartwatch,5,5668.39,5,26924.85,UPI,0.0,7,3,No
+ORD00496,2025-02-05,CUST0103,Priya Iyer,Female,33,West,Ahmedabad,Books,Biography,5,561.86,20,2247.44,Debit Card,0.0,2,5,No
+ORD00059,2025-02-05,CUST0339,Aman Nair,Female,59,North,Chandigarh,Books,Self-Help Book,2,153.99,5,292.58,Credit Card,34.44,6,3,No
+ORD00769,2025-02-05,CUST0090,Aditya Mehta,Female,47,North,Delhi,Sports,Running Shoes,1,2321.64,20,1857.31,UPI,0.0,9,1,Yes
+ORD00621,2025-02-06,CUST0100,Kavya Verma,Male,55,Central,Nagpur,Beauty,Face Wash,1,1615.86,10,1454.27,UPI,0.0,6,5,No
+ORD00157,2025-02-06,CUST0153,Arjun Verma,Male,31,West,Pune,Books,Cookbook,3,764.33,15,1949.04,Credit Card,0.0,10,2,No
+ORD00178,2025-02-06,CUST0153,Rahul Das,Female,19,Central,Bhopal,Electronics,Bluetooth Speaker,1,18990.65,15,16142.05,Net Banking,0.0,3,5,No
+ORD00203,2025-02-07,CUST0047,Arjun Mehta,Male,59,East,Patna,Clothing,T-Shirt,2,1080.13,10,1944.23,UPI,0.0,7,5,No
+ORD00625,2025-02-08,CUST0014,Priya Das,Male,36,West,Pune,Sports,Yoga Mat,3,4376.66,15,11160.48,UPI,0.0,5,1,No
+ORD00547,2025-02-08,CUST0025,Kavya Mehta,Female,32,East,Bhubaneswar,Beauty,Sunscreen,3,552.28,10,1491.16,Debit Card,0.0,9,3,Yes
+ORD00840,2025-02-08,CUST0107,Neha Mehta,Female,39,Central,Bhopal,Home & Kitchen,Air Fryer,5,4784.43,10,21529.94,Debit Card,0.0,5,5,No
+ORD00098,2025-02-10,CUST0014,Meera Sharma,Female,42,East,Bhubaneswar,Home & Kitchen,Bed Sheet Set,4,1540.82,5,5855.12,UPI,0.0,9,5,No
+ORD00112,2025-02-10,CUST0376,Arjun Patel,Female,47,North,Lucknow,Beauty,Lipstick,3,950.35,20,2280.84,Cash on Delivery,0.0,2,1,No
+ORD00839,2025-02-10,CUST0021,Vivaan Das,Female,23,Central,Nagpur,Beauty,Face Wash,3,1253.69,15,3196.91,Debit Card,0.0,7,5,Yes
+ORD00510,2025-02-11,CUST0390,Riya Verma,Male,33,East,Bhubaneswar,Clothing,Jacket,5,1112.48,0,5562.4,Debit Card,0.0,5,3,No
+ORD00283,2025-02-11,CUST0304,Priya Patel,Male,25,West,Mumbai,Beauty,Sunscreen,2,694.87,15,1181.28,UPI,0.0,1,5,No
+ORD00483,2025-02-12,CUST0092,Ishaan Gupta,Female,41,North,Lucknow,Electronics,Wireless Earbuds,5,17626.72,0,88133.6,UPI,0.0,6,5,No
+ORD00765,2025-02-13,CUST0053,Meera Patel,Male,21,West,Ahmedabad,Home & Kitchen,Mixer Grinder,2,3993.38,5,7587.42,Debit Card,0.0,3,4,Yes
+ORD00726,2025-02-13,CUST0384,Priya Das,Female,41,South,Chennai,Electronics,Smartphone,3,5409.06,0,16227.18,Credit Card,0.0,4,4,No
+ORD00811,2025-02-14,CUST0102,Diya Iyer,Female,58,Central,Nagpur,Clothing,Jacket,4,1234.49,0,4937.96,Credit Card,0.0,2,4,No
+ORD00794,2025-02-14,CUST0365,Aditya Mehta,Male,63,Central,Bhopal,Grocery,Spice Set,3,413.81,0,1241.43,UPI,0.0,10,5,No
+ORD00136,2025-02-14,CUST0318,Vivaan Nair,Female,18,West,Pune,Clothing,Sneakers,3,1449.0,10,3912.3,Credit Card,0.0,10,4,No
+ORD00384,2025-02-16,CUST0288,Kavya Patel,Male,58,West,Mumbai,Books,Biography,1,555.89,15,472.51,UPI,84.13,10,1,No
+ORD00019,2025-02-17,CUST0239,Karan Nair,Female,62,West,Ahmedabad,Electronics,Bluetooth Speaker,2,21913.6,0,43827.2,Credit Card,0.0,9,4,No
+ORD00187,2025-02-18,CUST0310,Ishaan Iyer,Male,43,Central,Nagpur,Electronics,Laptop,1,8978.87,10,8080.98,Cash on Delivery,0.0,8,5,No
+ORD00502,2025-02-18,CUST0122,Vivaan Iyer,Female,42,Central,Raipur,Books,Fiction Novel,5,156.08,15,663.34,Credit Card,62.41,10,4,No
+ORD00460,2025-02-18,CUST0338,Riya Patel,Female,30,South,Chennai,Home & Kitchen,Air Fryer,3,1529.27,15,3899.64,UPI,0.0,9,5,No
+ORD00160,2025-02-19,CUST0399,Aman Gupta,Female,46,West,Mumbai,Electronics,Wireless Earbuds,5,8423.2,5,40010.2,Net Banking,0.0,4,5,No
+ORD00367,2025-02-20,CUST0134,Kabir Singh,Female,27,Central,Nagpur,Sports,Football,5,3793.9,10,17072.55,Credit Card,0.0,6,4,No
+ORD00859,2025-02-21,CUST0052,Neha Singh,Female,18,West,Ahmedabad,Grocery,Tea Pack,3,630.88,10,1703.38,UPI,0.0,3,3,No
+ORD00923,2025-02-21,CUST0152,Karan Gupta,Female,31,North,Chandigarh,Toys,Board Game,5,1570.87,20,6283.48,UPI,0.0,10,5,No
+ORD00378,2025-02-21,CUST0271,Riya Gupta,Other,43,Central,Nagpur,Books,Fiction Novel,3,541.41,5,1543.02,Credit Card,0.0,7,4,No
+ORD00746,2025-02-22,CUST0311,Aman Gupta,Male,25,East,Patna,Books,Biography,3,166.22,0,498.66,Debit Card,97.18,1,3,No
+ORD00086,2025-02-22,CUST0007,Aarav Reddy,Female,24,North,Lucknow,Toys,Puzzle Set,5,965.48,10,4344.66,UPI,0.0,7,4,No
+ORD00790,2025-02-23,CUST0082,Arjun Das,Male,39,North,Chandigarh,Clothing,T-Shirt,4,2513.64,15,8546.38,Credit Card,0.0,4,5,No
+ORD00207,2025-02-23,CUST0099,Neha Singh,Female,29,South,Hyderabad,Electronics,Wireless Earbuds,1,14749.01,25,11061.76,Credit Card,0.0,6,4,No
+ORD00842,2025-02-23,CUST0303,Rahul Iyer,Male,21,South,Hyderabad,Beauty,Lipstick,1,1570.84,0,1570.84,UPI,0.0,8,3,No
+ORD00386,2025-02-23,CUST0175,Ishaan Patel,Other,60,South,Hyderabad,Clothing,Jacket,4,515.43,5,1958.63,UPI,0.0,3,4,No
+ORD00208,2025-02-25,CUST0020,Aarav Verma,Female,47,Central,Bhopal,Grocery,Spice Set,2,967.04,10,1740.67,Net Banking,0.0,10,3,No
+ORD00583,2025-02-25,CUST0213,Priya Reddy,Female,46,North,Chandigarh,Clothing,T-Shirt,4,2942.91,0,11771.64,UPI,0.0,1,5,Yes
+ORD00773,2025-02-25,CUST0073,Ananya Sharma,Male,42,West,Mumbai,Electronics,Wireless Earbuds,4,1949.93,0,7799.72,UPI,0.0,2,5,Yes
+ORD00447,2025-02-25,CUST0214,Zoya Patel,Male,59,West,Ahmedabad,Books,Fiction Novel,1,655.5,0,655.5,Debit Card,89.38,7,3,No
+ORD00893,2025-02-27,CUST0172,Rohan Das,Male,38,West,Mumbai,Home & Kitchen,Non-stick Pan,4,899.56,0,3598.24,Net Banking,0.0,1,4,No
+ORD00690,2025-02-28,CUST0370,Ishaan Mehta,Female,40,South,Bengaluru,Electronics,Smartwatch,3,4041.38,10,10911.73,UPI,0.0,6,3,No
+ORD00365,2025-03-02,CUST0395,Aditya Verma,Male,35,East,Patna,Toys,Puzzle Set,3,1982.17,20,4757.21,Net Banking,0.0,6,1,No
+ORD00049,2025-03-03,CUST0305,Kavya Sharma,Male,59,South,Chennai,Home & Kitchen,Mixer Grinder,5,5236.03,0,26180.15,Debit Card,0.0,6,3,No
+ORD00889,2025-03-04,CUST0374,Zoya Reddy,Male,61,North,Delhi,Clothing,Kurta,5,2178.23,20,8712.92,UPI,0.0,4,3,No
+ORD00846,2025-03-06,CUST0281,Riya Iyer,Female,38,South,Chennai,Sports,Football,5,5211.23,0,26056.15,Debit Card,0.0,5,4,No
+ORD00344,2025-03-07,CUST0192,Riya Verma,Female,37,Central,Bhopal,Home & Kitchen,Bed Sheet Set,5,962.97,5,4574.11,Net Banking,0.0,3,4,No
+ORD00722,2025-03-10,CUST0178,Diya Patel,Male,64,South,Bengaluru,Sports,Yoga Mat,2,6923.91,10,12463.04,UPI,0.0,8,2,No
+ORD00581,2025-03-10,CUST0305,Ishaan Das,Male,38,Central,Nagpur,Clothing,Jeans,1,2779.12,15,2362.25,UPI,0.0,5,4,No
+ORD00587,2025-03-10,CUST0004,Ishaan Gupta,Female,48,Central,Nagpur,Clothing,Sneakers,4,603.05,0,2412.2,UPI,0.0,7,4,No
+ORD00333,2025-03-10,CUST0319,Kabir Verma,Female,60,South,Hyderabad,Electronics,Smartwatch,4,10543.2,15,35846.88,UPI,0.0,7,4,Yes
+ORD00884,2025-03-10,CUST0312,Rahul Singh,Male,32,East,Patna,Electronics,Smartphone,2,24882.86,15,42300.86,UPI,0.0,9,4,No
+ORD00850,2025-03-11,CUST0271,Kabir Sharma,Other,64,West,Ahmedabad,Home & Kitchen,Non-stick Pan,2,4230.54,10,7614.97,Cash on Delivery,0.0,7,5,No
+ORD00002,2025-03-11,CUST0164,Kabir Verma,Male,46,South,Bengaluru,Electronics,Wireless Earbuds,4,4189.08,0,16756.32,Credit Card,0.0,4,4,No
+ORD00550,2025-03-12,CUST0122,Riya Mehta,Male,19,North,Delhi,Electronics,Smartphone,1,9993.59,25,7495.19,Debit Card,0.0,8,4,Yes
+ORD00698,2025-03-12,CUST0119,Kabir Singh,Male,34,West,Pune,Toys,Remote Car,1,494.05,10,444.65,Net Banking,87.48,8,3,No
+ORD00235,2025-03-13,CUST0137,Kavya Das,Male,21,Central,Bhopal,Beauty,Sunscreen,1,1818.04,10,1636.24,Debit Card,0.0,10,4,No
+ORD00569,2025-03-13,CUST0312,Rahul Verma,Female,53,West,Mumbai,Clothing,Sneakers,4,2286.24,25,6858.72,UPI,0.0,9,5,No
+ORD00162,2025-03-14,CUST0377,Sara Reddy,Male,52,West,Mumbai,Electronics,Bluetooth Speaker,5,23804.37,5,113070.76,Debit Card,0.0,6,3,No
+ORD00495,2025-03-16,CUST0154,Aarav Sharma,Female,42,West,Mumbai,Electronics,Laptop,5,11983.8,20,47935.2,Cash on Delivery,0.0,2,5,No
+ORD00792,2025-03-16,CUST0279,Sara Patel,Female,46,Central,Nagpur,Home & Kitchen,Air Fryer,2,2923.26,0,5846.52,Debit Card,0.0,10,4,No
+ORD00718,2025-03-16,CUST0185,Zoya Singh,Male,53,South,Hyderabad,Toys,Building Blocks,4,766.42,15,2605.83,Credit Card,0.0,3,2,No
+ORD00973,2025-03-17,CUST0036,Riya Mehta,Male,40,North,Chandigarh,Books,Comic Book,2,470.87,0,941.74,Credit Card,60.61,5,3,No
+ORD00145,2025-03-17,CUST0359,Karan Iyer,Female,18,North,Chandigarh,Grocery,Cooking Oil 1L,1,904.0,10,813.6,Cash on Delivery,80.15,9,4,No
+ORD00354,2025-03-17,CUST0270,Kabir Das,Female,33,Central,Nagpur,Toys,Puzzle Set,5,1235.61,15,5251.34,Debit Card,0.0,6,5,No
+ORD00694,2025-03-18,CUST0020,Diya Mehta,Male,50,West,Mumbai,Toys,Puzzle Set,5,1135.11,20,4540.44,Credit Card,0.0,10,4,No
+ORD00916,2025-03-18,CUST0208,Aditya Mehta,Female,61,West,Pune,Beauty,Sunscreen,4,1403.94,10,5054.18,Credit Card,0.0,6,4,No
+ORD00303,2025-03-19,CUST0394,Zoya Mehta,Female,51,North,Lucknow,Electronics,Wireless Earbuds,4,18678.43,15,63506.66,Net Banking,0.0,8,3,No
+ORD00461,2025-03-20,CUST0366,Karan Sharma,Male,40,South,Bengaluru,Grocery,Spice Set,5,167.63,5,796.24,UPI,78.34,8,1,No
+ORD00406,2025-03-20,CUST0162,Aarav Patel,Female,40,South,Hyderabad,Home & Kitchen,Non-stick Pan,3,951.57,15,2426.5,Credit Card,0.0,8,4,Yes
+ORD00703,2025-03-21,CUST0325,Ishaan Gupta,Male,64,South,Chennai,Beauty,Shampoo,4,1319.73,10,4751.03,UPI,0.0,10,1,No
+ORD00560,2025-03-21,CUST0183,Ananya Gupta,Male,20,North,Lucknow,Electronics,Smartwatch,4,5372.1,20,17190.72,Debit Card,0.0,8,4,No
+ORD00329,2025-03-22,CUST0326,Ishaan Das,Male,60,Central,Nagpur,Toys,Board Game,4,1423.87,25,4271.61,UPI,0.0,9,4,Yes
+ORD00588,2025-03-22,CUST0220,Vivaan Patel,Male,42,West,Pune,Electronics,Bluetooth Speaker,3,7847.6,10,21188.52,Debit Card,0.0,2,5,No
+ORD00784,2025-03-23,CUST0098,Arjun Iyer,Male,19,South,Hyderabad,Clothing,T-Shirt,5,485.63,10,2185.34,UPI,0.0,9,4,No
+ORD00561,2025-03-24,CUST0288,Rahul Das,Female,63,North,Delhi,Books,Fiction Novel,1,794.58,15,675.39,Cash on Delivery,57.05,9,5,No
+ORD00605,2025-03-25,CUST0243,Ananya Reddy,Male,37,South,Bengaluru,Clothing,Sneakers,5,2881.25,0,14406.25,Credit Card,0.0,9,2,No
+ORD00527,2025-03-25,CUST0251,Kavya Reddy,Male,47,South,Bengaluru,Grocery,Rice 5kg,1,1115.28,0,1115.28,UPI,0.0,1,4,No
+ORD00468,2025-03-26,CUST0289,Kavya Verma,Female,19,South,Hyderabad,Toys,Building Blocks,4,2109.58,20,6750.66,Debit Card,0.0,6,5,No
+ORD00930,2025-03-27,CUST0146,Rahul Nair,Male,34,Central,Nagpur,Toys,Board Game,2,656.34,0,1312.68,UPI,0.0,8,4,No
+ORD00242,2025-03-28,CUST0025,Meera Das,Male,23,South,Chennai,Grocery,Snacks Combo,3,698.49,0,2095.47,Credit Card,0.0,4,3,Yes
+ORD00195,2025-03-28,CUST0218,Neha Singh,Other,41,West,Mumbai,Toys,Remote Car,5,719.53,15,3058.0,Debit Card,0.0,5,5,No
+ORD00340,2025-03-28,CUST0352,Rahul Reddy,Male,64,West,Pune,Clothing,Jacket,1,1526.06,5,1449.76,UPI,0.0,2,4,Yes
+ORD00410,2025-03-30,CUST0280,Zoya Das,Female,52,Central,Bhopal,Electronics,Smartwatch,4,13025.01,25,39075.03,Credit Card,0.0,10,4,No
+ORD00048,2025-03-30,CUST0044,Aarav Iyer,Male,43,Central,Bhopal,Beauty,Lipstick,2,1066.66,0,2133.32,UPI,0.0,2,4,No
+ORD00991,2025-03-30,CUST0160,Aman Das,Male,23,North,Chandigarh,Books,Comic Book,1,191.18,10,172.06,UPI,40.25,2,1,No
+ORD00135,2025-03-31,CUST0029,Ishaan Patel,Male,50,South,Hyderabad,Home & Kitchen,Table Lamp,3,5983.15,10,16154.5,Net Banking,0.0,4,2,No
+ORD00064,2025-03-31,CUST0374,Vivaan Verma,Male,25,East,Kolkata,Beauty,Sunscreen,3,2150.99,15,5485.02,UPI,0.0,8,4,No
+ORD00473,2025-03-31,CUST0179,Vivaan Nair,Female,55,North,Delhi,Toys,Remote Car,2,1422.06,15,2417.5,Debit Card,0.0,2,5,No
+ORD00557,2025-04-01,CUST0221,Neha Gupta,Male,48,South,Bengaluru,Toys,Puzzle Set,5,1231.65,15,5234.51,Credit Card,0.0,1,5,No
+ORD00389,2025-04-01,CUST0027,Karan Das,Male,36,West,Pune,Grocery,Snacks Combo,5,888.09,20,3552.36,Cash on Delivery,0.0,7,4,No
+ORD00905,2025-04-02,CUST0393,Karan Patel,Male,33,East,Bhubaneswar,Electronics,Smartphone,4,10836.61,15,36844.47,Credit Card,0.0,9,5,No
+ORD00552,2025-04-02,CUST0055,Kabir Singh,Male,30,North,Delhi,Grocery,Cooking Oil 1L,1,129.92,15,110.43,Net Banking,30.55,8,5,No
+ORD00011,2025-04-03,CUST0111,Rahul Sharma,Female,62,East,Patna,Home & Kitchen,Air Fryer,2,3797.63,20,6076.21,UPI,0.0,10,2,No
+ORD00752,2025-04-03,CUST0136,Sara Reddy,Male,42,East,Kolkata,Electronics,Laptop,3,17068.76,0,51206.28,Credit Card,0.0,5,3,No
+ORD00827,2025-04-04,CUST0133,Riya Iyer,Male,32,West,Pune,Grocery,Cooking Oil 1L,3,942.5,10,2544.75,Credit Card,0.0,7,3,No
+ORD00228,2025-04-04,CUST0357,Meera Reddy,Male,54,South,Bengaluru,Electronics,Laptop,1,12121.95,0,12121.95,Credit Card,0.0,10,4,No
+ORD00024,2025-04-04,CUST0365,Kavya Iyer,Male,45,North,Delhi,Sports,Football,4,6684.7,0,26738.8,Debit Card,0.0,9,4,No
+ORD00108,2025-04-05,CUST0183,Priya Sharma,Male,34,South,Chennai,Electronics,Smartwatch,3,13513.72,5,38514.1,Credit Card,0.0,9,5,No
+ORD00523,2025-04-05,CUST0318,Riya Gupta,Female,56,North,Chandigarh,Grocery,Tea Pack,2,749.96,10,1349.93,Cash on Delivery,0.0,5,5,No
+ORD00542,2025-04-05,CUST0014,Vivaan Nair,Female,32,South,Chennai,Sports,Cricket Bat,4,2581.88,5,9811.14,UPI,0.0,4,4,No
+ORD00100,2025-04-06,CUST0152,Isha Das,Female,36,West,Mumbai,Grocery,Tea Pack,2,613.76,15,1043.39,Debit Card,0.0,3,2,No
+ORD00065,2025-04-06,CUST0198,Priya Das,Male,64,West,Pune,Electronics,Laptop,2,15542.53,10,27976.55,UPI,0.0,4,3,No
+ORD00836,2025-04-06,CUST0302,Diya Sharma,Male,59,South,Chennai,Toys,Building Blocks,1,489.02,10,440.12,Credit Card,57.55,1,4,No
+ORD00176,2025-04-08,CUST0333,Kavya Singh,Male,39,East,Patna,Clothing,Sneakers,4,655.89,20,2098.85,UPI,0.0,7,4,Yes
+ORD00623,2025-04-10,CUST0087,Vivaan Das,Male,24,North,Lucknow,Toys,Action Figure,5,1279.7,10,5758.65,Debit Card,0.0,4,4,No
+ORD00008,2025-04-11,CUST0310,Ishaan Reddy,Female,61,East,Patna,Electronics,Laptop,3,22884.54,5,65220.94,UPI,0.0,5,4,No
+ORD00713,2025-04-12,CUST0299,Diya Das,Male,32,North,Lucknow,Sports,Football,2,6566.48,10,11819.66,Debit Card,0.0,4,4,No
+ORD00872,2025-04-13,CUST0132,Diya Gupta,Male,58,Central,Raipur,Sports,Cricket Bat,5,1952.09,10,8784.4,UPI,0.0,2,5,No
+ORD00419,2025-04-13,CUST0093,Zoya Verma,Male,38,Central,Bhopal,Grocery,Spice Set,3,873.32,25,1964.97,Debit Card,0.0,2,3,No
+ORD00934,2025-04-13,CUST0175,Meera Reddy,Female,39,South,Bengaluru,Grocery,Rice 5kg,5,681.02,20,2724.08,Cash on Delivery,0.0,3,4,No
+ORD00687,2025-04-14,CUST0390,Neha Nair,Male,55,North,Delhi,Home & Kitchen,Mixer Grinder,3,1935.87,5,5517.23,Credit Card,0.0,1,5,No
+ORD00229,2025-04-14,CUST0098,Ishaan Nair,Male,50,South,Hyderabad,Beauty,Sunscreen,4,1694.99,20,5423.97,Debit Card,0.0,3,5,No
+ORD00506,2025-04-15,CUST0305,Rohan Patel,Male,59,West,Mumbai,Grocery,Snacks Combo,3,105.28,5,300.05,UPI,50.74,7,4,Yes
+ORD00946,2025-04-15,CUST0138,Neha Mehta,Female,40,South,Hyderabad,Electronics,Smartwatch,5,20426.57,5,97026.21,Credit Card,0.0,2,3,No
+ORD00291,2025-04-15,CUST0356,Priya Nair,Male,25,South,Chennai,Grocery,Spice Set,2,866.35,10,1559.43,UPI,0.0,5,4,No
+ORD00141,2025-04-16,CUST0236,Diya Verma,Male,21,South,Bengaluru,Electronics,Wireless Earbuds,2,11793.35,10,21228.03,UPI,0.0,3,5,No
+ORD00081,2025-04-16,CUST0250,Rohan Singh,Female,30,North,Lucknow,Home & Kitchen,Bed Sheet Set,2,2805.78,5,5330.98,UPI,0.0,5,4,No
+ORD00185,2025-04-17,CUST0349,Kabir Patel,Female,24,South,Chennai,Home & Kitchen,Air Fryer,2,4446.63,0,8893.26,Credit Card,0.0,4,3,No
+ORD00214,2025-04-17,CUST0338,Rahul Nair,Female,46,South,Chennai,Grocery,Tea Pack,4,988.58,10,3558.89,UPI,0.0,2,5,No
+ORD00126,2025-04-17,CUST0247,Kabir Sharma,Female,39,East,Patna,Electronics,Smartwatch,1,16746.42,0,16746.42,Cash on Delivery,0.0,10,5,Yes
+ORD00672,2025-04-18,CUST0064,Zoya Reddy,Male,26,South,Bengaluru,Electronics,Laptop,4,9034.65,15,30717.81,Credit Card,0.0,4,4,No
+ORD00650,2025-04-18,CUST0164,Karan Gupta,Female,46,East,Kolkata,Home & Kitchen,Air Fryer,4,3026.74,15,10290.92,Debit Card,0.0,6,5,No
+ORD00343,2025-04-18,CUST0219,Vivaan Das,Male,49,Central,Raipur,Beauty,Face Wash,4,194.37,15,660.86,UPI,99.46,7,3,No
+ORD00317,2025-04-18,CUST0046,Diya Reddy,Male,42,East,Kolkata,Sports,Yoga Mat,3,7298.67,25,16422.01,Credit Card,0.0,5,5,No
+ORD00858,2025-04-19,CUST0373,Aditya Sharma,Female,25,Central,Nagpur,Home & Kitchen,Table Lamp,2,996.3,10,1793.34,Net Banking,0.0,10,5,No
+ORD00028,2025-04-19,CUST0201,Vivaan Das,Male,60,North,Delhi,Electronics,Smartwatch,4,1724.51,20,5518.43,UPI,0.0,9,5,Yes
+ORD00362,2025-04-19,CUST0381,Kavya Iyer,Male,37,South,Chennai,Beauty,Perfume,3,918.97,0,2756.91,Cash on Delivery,0.0,6,4,No
+ORD00549,2025-04-20,CUST0243,Neha Gupta,Male,64,South,Hyderabad,Home & Kitchen,Bed Sheet Set,3,1730.09,20,4152.22,Credit Card,0.0,2,5,Yes
+ORD00993,2025-04-20,CUST0264,Kabir Reddy,Male,27,South,Bengaluru,Grocery,Cooking Oil 1L,2,1078.24,0,2156.48,Credit Card,0.0,2,4,No
+ORD00472,2025-04-20,CUST0214,Karan Nair,Female,28,South,Hyderabad,Beauty,Perfume,5,1337.14,5,6351.42,UPI,0.0,10,4,No
+ORD00031,2025-04-20,CUST0129,Karan Singh,Female,25,North,Chandigarh,Beauty,Sunscreen,2,520.13,10,936.23,UPI,56.64,3,3,Yes
+ORD00910,2025-04-20,CUST0378,Vivaan Nair,Male,60,Central,Raipur,Electronics,Laptop,5,17154.64,20,68618.56,Cash on Delivery,0.0,1,2,No
+ORD00878,2025-04-20,CUST0108,Zoya Singh,Male,35,South,Hyderabad,Beauty,Face Wash,2,946.18,10,1703.12,Credit Card,0.0,9,3,Yes
+ORD00058,2025-04-21,CUST0216,Arjun Iyer,Male,55,North,Delhi,Electronics,Bluetooth Speaker,3,20743.09,10,56006.34,UPI,0.0,9,5,Yes
+ORD00890,2025-04-21,CUST0263,Sara Reddy,Female,51,Central,Raipur,Home & Kitchen,Bed Sheet Set,1,5652.17,15,4804.34,UPI,0.0,10,3,No
+ORD00251,2025-04-21,CUST0176,Kabir Verma,Female,49,Central,Raipur,Home & Kitchen,Mixer Grinder,2,4509.95,10,8117.91,Credit Card,0.0,2,3,No
+ORD00281,2025-04-21,CUST0059,Ananya Nair,Female,36,South,Chennai,Grocery,Spice Set,2,386.78,0,773.56,Cash on Delivery,89.79,2,5,Yes
+ORD00788,2025-04-22,CUST0102,Aarav Sharma,Female,39,Central,Raipur,Electronics,Bluetooth Speaker,2,1380.21,25,2070.32,Credit Card,0.0,9,3,No
+ORD00592,2025-04-25,CUST0152,Diya Gupta,Male,34,South,Chennai,Beauty,Perfume,4,1615.82,15,5493.79,Debit Card,0.0,5,1,No
+ORD00241,2025-04-25,CUST0040,Meera Nair,Male,61,Central,Raipur,Books,Comic Book,3,732.46,0,2197.38,UPI,0.0,7,5,No
+ORD00420,2025-04-28,CUST0309,Vivaan Singh,Female,42,East,Patna,Electronics,Laptop,2,9701.9,0,19403.8,Cash on Delivery,0.0,7,4,No
+ORD00036,2025-04-29,CUST0025,Meera Sharma,Female,60,West,Pune,Beauty,Perfume,4,2453.12,20,7849.98,Net Banking,0.0,5,4,No
+ORD00666,2025-04-29,CUST0133,Arjun Singh,Female,47,South,Bengaluru,Toys,Action Figure,3,1549.69,25,3486.8,Net Banking,0.0,10,3,No
+ORD00111,2025-04-29,CUST0015,Rohan Patel,Male,63,West,Ahmedabad,Clothing,Jacket,1,2001.09,5,1901.04,Credit Card,0.0,4,5,No
+ORD00325,2025-05-02,CUST0188,Arjun Verma,Female,60,South,Bengaluru,Beauty,Sunscreen,2,2139.4,10,3850.92,Debit Card,0.0,8,2,No
+ORD00562,2025-05-02,CUST0307,Diya Iyer,Female,26,South,Chennai,Clothing,Kurta,4,991.89,5,3769.18,Credit Card,0.0,10,4,No
+ORD00183,2025-05-03,CUST0072,Vivaan Reddy,Female,35,Central,Raipur,Clothing,Jacket,5,2417.31,0,12086.55,Debit Card,0.0,4,5,No
+ORD00274,2025-05-04,CUST0262,Kavya Nair,Female,52,North,Chandigarh,Clothing,Jeans,3,764.92,5,2180.02,Credit Card,0.0,8,4,No
+ORD00089,2025-05-04,CUST0176,Arjun Iyer,Female,45,North,Delhi,Clothing,T-Shirt,1,2021.1,5,1920.04,Net Banking,0.0,1,3,Yes
+ORD00929,2025-05-05,CUST0345,Isha Sharma,Male,27,Central,Nagpur,Sports,Football,3,5524.58,25,12430.3,Debit Card,0.0,8,5,No
+ORD00435,2025-05-06,CUST0015,Aarav Mehta,Female,32,Central,Raipur,Clothing,Sneakers,3,1211.82,5,3453.69,Net Banking,0.0,2,5,No
+ORD00018,2025-05-06,CUST0036,Zoya Sharma,Male,44,North,Delhi,Books,Cookbook,5,732.71,20,2930.84,UPI,0.0,10,5,No
+ORD00073,2025-05-07,CUST0026,Ananya Iyer,Male,55,East,Kolkata,Electronics,Bluetooth Speaker,3,15124.33,15,38567.04,Credit Card,0.0,1,3,No
+ORD00382,2025-05-07,CUST0075,Kavya Das,Male,61,East,Kolkata,Clothing,T-Shirt,4,1207.65,5,4589.07,Debit Card,0.0,1,5,No
+ORD00971,2025-05-08,CUST0167,Aarav Singh,Male,32,West,Pune,Grocery,Cooking Oil 1L,5,856.13,0,4280.65,UPI,0.0,5,4,No
+ORD00449,2025-05-10,CUST0386,Arjun Sharma,Male,37,West,Pune,Grocery,Spice Set,1,1024.64,0,1024.64,Debit Card,0.0,8,3,Yes
+ORD00259,2025-05-11,CUST0040,Aditya Singh,Female,22,East,Patna,Grocery,Cooking Oil 1L,4,230.96,0,923.84,Debit Card,42.42,6,3,No
+ORD00360,2025-05-11,CUST0251,Aditya Das,Female,22,North,Delhi,Clothing,T-Shirt,2,1121.22,5,2130.32,Net Banking,0.0,5,5,No
+ORD00144,2025-05-11,CUST0266,Aman Nair,Male,21,Central,Raipur,Sports,Cricket Bat,1,6815.12,0,6815.12,Credit Card,0.0,8,5,No
+ORD00375,2025-05-13,CUST0099,Kavya Mehta,Male,36,Central,Raipur,Sports,Cricket Bat,5,1424.33,5,6765.57,Cash on Delivery,0.0,3,5,No
+ORD00084,2025-05-13,CUST0335,Meera Singh,Female,28,East,Kolkata,Toys,Building Blocks,3,1857.0,15,4735.35,UPI,0.0,2,3,No
+ORD00954,2025-05-14,CUST0085,Isha Mehta,Male,43,East,Patna,Grocery,Spice Set,1,491.78,20,393.42,Net Banking,109.57,9,5,No
+ORD00785,2025-05-14,CUST0381,Karan Singh,Male,26,West,Mumbai,Grocery,Snacks Combo,3,648.28,0,1944.84,UPI,0.0,2,5,No
+ORD00452,2025-05-14,CUST0395,Rohan Patel,Male,44,South,Chennai,Clothing,T-Shirt,1,2995.74,5,2845.95,Cash on Delivery,0.0,2,4,No
+ORD00931,2025-05-14,CUST0164,Isha Iyer,Female,54,Central,Bhopal,Electronics,Wireless Earbuds,5,12754.49,10,57395.2,Net Banking,0.0,8,4,No
+ORD00381,2025-05-15,CUST0157,Karan Singh,Male,62,Central,Bhopal,Toys,Action Figure,3,1854.78,20,4451.47,Credit Card,0.0,6,3,No
+ORD00866,2025-05-15,CUST0144,Aditya Patel,Female,47,South,Chennai,Books,Cookbook,1,581.64,15,494.39,UPI,59.29,6,4,No
+ORD00520,2025-05-16,CUST0328,Rohan Das,Male,49,Central,Nagpur,Sports,Running Shoes,3,1150.04,0,3450.12,Credit Card,0.0,4,1,No
+ORD00899,2025-05-16,CUST0141,Priya Singh,Female,44,East,Bhubaneswar,Beauty,Shampoo,5,185.16,15,786.93,Cash on Delivery,101.24,3,3,No
+ORD00103,2025-05-17,CUST0301,Meera Verma,Male,31,Central,Nagpur,Grocery,Cooking Oil 1L,4,265.21,20,848.67,Cash on Delivery,108.63,3,5,No
+ORD00700,2025-05-17,CUST0198,Ananya Iyer,Male,22,Central,Nagpur,Electronics,Smartphone,2,10404.69,0,20809.38,Debit Card,0.0,7,5,No
+ORD00097,2025-05-17,CUST0273,Kabir Mehta,Male,43,South,Chennai,Electronics,Wireless Earbuds,1,6902.8,5,6557.66,UPI,0.0,5,5,Yes
+ORD00778,2025-05-17,CUST0269,Kavya Sharma,Male,58,East,Bhubaneswar,Beauty,Shampoo,1,1790.47,0,1790.47,Credit Card,0.0,2,5,No
+ORD00222,2025-05-18,CUST0120,Neha Gupta,Female,20,Central,Bhopal,Sports,Running Shoes,4,3962.54,0,15850.16,Net Banking,0.0,8,3,No
+ORD00717,2025-05-18,CUST0285,Isha Sharma,Female,32,South,Hyderabad,Home & Kitchen,Non-stick Pan,4,4318.39,10,15546.2,Net Banking,0.0,3,2,No
+ORD00034,2025-05-19,CUST0104,Sara Nair,Male,43,South,Chennai,Beauty,Face Wash,3,535.83,25,1205.62,Debit Card,0.0,6,3,No
+ORD00479,2025-05-19,CUST0160,Rohan Reddy,Female,57,West,Ahmedabad,Grocery,Tea Pack,5,136.07,10,612.31,UPI,63.3,7,3,No
+ORD00412,2025-05-20,CUST0274,Karan Nair,Female,63,North,Lucknow,Toys,Action Figure,3,519.61,15,1325.01,Credit Card,0.0,8,5,No
+ORD00663,2025-05-20,CUST0350,Isha Nair,Female,43,South,Bengaluru,Electronics,Smartwatch,5,3387.46,0,16937.3,Net Banking,0.0,9,2,No
+ORD00124,2025-05-20,CUST0034,Rohan Reddy,Female,59,Central,Bhopal,Electronics,Smartphone,2,20472.87,0,40945.74,Cash on Delivery,0.0,3,5,Yes
+ORD00285,2025-05-20,CUST0269,Aditya Gupta,Female,37,North,Chandigarh,Home & Kitchen,Mixer Grinder,3,3553.51,10,9594.48,UPI,0.0,4,5,Yes
+ORD00955,2025-05-20,CUST0146,Aman Iyer,Female,50,Central,Bhopal,Sports,Running Shoes,5,4851.43,20,19405.72,Debit Card,0.0,8,5,No
+ORD00481,2025-05-22,CUST0310,Kabir Reddy,Female,52,West,Pune,Electronics,Wireless Earbuds,1,2628.42,25,1971.32,Net Banking,0.0,2,5,Yes
+ORD00661,2025-05-22,CUST0266,Rohan Iyer,Male,55,East,Patna,Books,Cookbook,5,633.96,15,2694.33,UPI,0.0,5,5,No
+ORD00602,2025-05-22,CUST0335,Ananya Gupta,Male,52,East,Kolkata,Home & Kitchen,Table Lamp,2,2999.93,0,5999.86,UPI,0.0,10,3,No
+ORD00050,2025-05-23,CUST0017,Kavya Nair,Male,44,Central,Raipur,Electronics,Bluetooth Speaker,5,23288.12,10,104796.54,Debit Card,0.0,8,5,No
+ORD00147,2025-05-24,CUST0389,Kavya Sharma,Male,47,South,Hyderabad,Toys,Action Figure,2,534.16,20,854.66,UPI,86.12,3,2,Yes
+ORD00213,2025-05-24,CUST0178,Ishaan Iyer,Male,29,West,Ahmedabad,Beauty,Sunscreen,2,490.07,0,980.14,UPI,98.3,5,5,No
+ORD00030,2025-05-25,CUST0017,Sara Gupta,Male,25,North,Lucknow,Grocery,Rice 5kg,1,1007.41,10,906.67,Credit Card,118.15,3,2,No
+ORD00170,2025-05-25,CUST0295,Aarav Reddy,Female,43,Central,Raipur,Home & Kitchen,Mixer Grinder,3,2599.32,0,7797.96,Net Banking,0.0,5,5,No
+ORD00180,2025-05-25,CUST0052,Meera Mehta,Female,29,Central,Raipur,Electronics,Wireless Earbuds,5,13315.04,5,63246.44,Credit Card,0.0,4,4,No
+ORD00453,2025-05-25,CUST0064,Kavya Singh,Male,26,South,Chennai,Electronics,Wireless Earbuds,1,19008.14,5,18057.73,Cash on Delivery,0.0,6,3,Yes
+ORD00736,2025-05-25,CUST0129,Kabir Nair,Female,31,Central,Nagpur,Beauty,Face Wash,2,1055.86,10,1900.55,Debit Card,0.0,4,1,No
+ORD00545,2025-05-25,CUST0012,Rohan Sharma,Male,22,Central,Bhopal,Grocery,Snacks Combo,1,81.01,5,76.96,Net Banking,46.33,6,5,Yes
+ORD00289,2025-05-26,CUST0181,Priya Patel,Female,20,North,Delhi,Electronics,Smartwatch,1,3557.48,5,3379.61,UPI,0.0,7,5,No
+ORD00246,2025-05-26,CUST0124,Sara Iyer,Male,33,South,Bengaluru,Beauty,Face Wash,2,1600.78,10,2881.4,Cash on Delivery,0.0,9,4,Yes
+ORD00754,2025-05-27,CUST0232,Vivaan Singh,Female,46,West,Ahmedabad,Home & Kitchen,Table Lamp,2,3372.2,15,5732.74,Debit Card,0.0,9,4,No
+ORD00322,2025-05-27,CUST0360,Zoya Singh,Male,58,South,Bengaluru,Home & Kitchen,Bed Sheet Set,5,2244.73,15,9540.1,Credit Card,0.0,2,5,Yes
+ORD00503,2025-05-27,CUST0143,Zoya Nair,Female,33,East,Bhubaneswar,Beauty,Sunscreen,1,171.74,10,154.57,UPI,84.01,9,4,No
+ORD00626,2025-05-27,CUST0334,Neha Mehta,Male,42,West,Ahmedabad,Electronics,Smartphone,4,10370.84,15,35260.86,Net Banking,0.0,2,5,No
+ORD00943,2025-05-28,CUST0143,Meera Iyer,Male,23,Central,Nagpur,Clothing,Kurta,2,2703.05,10,4865.49,UPI,0.0,6,4,No
+ORD00356,2025-05-30,CUST0175,Diya Singh,Male,56,East,Patna,Electronics,Laptop,1,8245.25,0,8245.25,Net Banking,0.0,9,5,No
+ORD00701,2025-05-30,CUST0245,Zoya Reddy,Male,49,West,Mumbai,Home & Kitchen,Non-stick Pan,5,1872.38,20,7489.52,Net Banking,0.0,5,5,No
+ORD00243,2025-05-30,CUST0261,Arjun Nair,Female,59,Central,Nagpur,Clothing,Jeans,5,2084.63,0,10423.15,Debit Card,0.0,3,5,No
+ORD00799,2025-05-31,CUST0089,Diya Reddy,Male,50,East,Kolkata,Toys,Action Figure,5,1104.71,25,4142.66,UPI,0.0,10,3,Yes
+ORD00444,2025-05-31,CUST0009,Arjun Gupta,Female,41,North,Lucknow,Electronics,Bluetooth Speaker,5,24419.54,5,115992.82,Credit Card,0.0,6,5,No
+ORD00548,2025-06-01,CUST0301,Zoya Nair,Male,35,West,Pune,Clothing,Jeans,1,582.1,15,494.78,UPI,85.3,3,5,No
+ORD00691,2025-06-01,CUST0334,Kabir Sharma,Male,58,East,Bhubaneswar,Clothing,Jacket,2,2848.23,10,5126.81,UPI,0.0,9,5,No
+ORD00254,2025-06-01,CUST0316,Meera Mehta,Female,62,South,Bengaluru,Electronics,Wireless Earbuds,4,10653.38,10,38352.17,Debit Card,0.0,6,5,No
+ORD00438,2025-06-02,CUST0206,Sara Nair,Other,56,East,Kolkata,Home & Kitchen,Air Fryer,5,4688.39,10,21097.76,Credit Card,0.0,3,3,No
+ORD00613,2025-06-03,CUST0018,Ishaan Patel,Female,58,East,Patna,Clothing,Kurta,2,539.01,5,1024.12,Net Banking,0.0,2,4,Yes
+ORD00964,2025-06-04,CUST0302,Aarav Verma,Male,40,Central,Bhopal,Electronics,Laptop,2,14365.05,0,28730.1,Debit Card,0.0,10,5,No
+ORD00078,2025-06-04,CUST0199,Ananya Nair,Female,63,South,Chennai,Clothing,Sneakers,3,1910.48,25,4298.58,Cash on Delivery,0.0,9,1,No
+ORD00798,2025-06-05,CUST0310,Ananya Mehta,Male,18,Central,Raipur,Grocery,Rice 5kg,4,571.29,0,2285.16,UPI,0.0,3,2,No
+ORD00350,2025-06-05,CUST0022,Rahul Verma,Male,20,West,Mumbai,Books,Fiction Novel,4,677.95,5,2576.21,Debit Card,0.0,3,4,Yes
+ORD00944,2025-06-06,CUST0160,Isha Mehta,Female,62,South,Hyderabad,Electronics,Wireless Earbuds,4,6727.87,20,21529.18,UPI,0.0,4,4,No
+ORD00628,2025-06-07,CUST0375,Kabir Sharma,Male,64,North,Chandigarh,Books,Comic Book,4,607.8,10,2188.08,Credit Card,0.0,7,5,No
+ORD00676,2025-06-08,CUST0107,Arjun Das,Female,25,East,Patna,Electronics,Laptop,1,20758.3,10,18682.47,UPI,0.0,2,3,No
+ORD00117,2025-06-08,CUST0161,Karan Reddy,Female,42,South,Bengaluru,Books,Biography,4,365.0,20,1168.0,UPI,0.0,10,4,No
+ORD00284,2025-06-08,CUST0169,Kabir Mehta,Male,25,Central,Raipur,Beauty,Perfume,2,2025.17,5,3847.82,Cash on Delivery,0.0,7,5,No
+ORD00396,2025-06-08,CUST0303,Isha Patel,Male,45,Central,Raipur,Toys,Board Game,4,709.45,0,2837.8,UPI,0.0,6,5,No
+ORD00500,2025-06-09,CUST0090,Neha Nair,Female,40,South,Hyderabad,Grocery,Snacks Combo,2,894.22,10,1609.6,UPI,0.0,7,1,No
+ORD00656,2025-06-09,CUST0195,Priya Verma,Female,43,North,Delhi,Home & Kitchen,Non-stick Pan,2,5744.91,0,11489.82,Cash on Delivery,0.0,5,4,No
+ORD00772,2025-06-09,CUST0063,Aarav Das,Male,56,Central,Bhopal,Electronics,Smartwatch,4,18819.41,0,75277.64,Debit Card,0.0,2,2,No
+ORD00963,2025-06-09,CUST0188,Aditya Mehta,Female,33,South,Hyderabad,Beauty,Lipstick,3,334.54,15,853.08,UPI,102.03,4,4,No
+ORD00649,2025-06-09,CUST0261,Isha Reddy,Male,23,East,Bhubaneswar,Toys,Action Figure,2,1000.33,15,1700.56,Net Banking,0.0,7,4,No
+ORD00861,2025-06-12,CUST0157,Aditya Mehta,Female,64,East,Patna,Clothing,Jeans,1,898.45,0,898.45,Debit Card,89.1,3,5,No
+ORD00465,2025-06-14,CUST0011,Isha Mehta,Female,34,East,Kolkata,Beauty,Lipstick,1,2157.71,0,2157.71,UPI,0.0,2,4,No
+ORD00729,2025-06-15,CUST0308,Rohan Iyer,Female,49,South,Chennai,Books,Cookbook,3,442.24,10,1194.05,Credit Card,0.0,9,4,No
+ORD00494,2025-06-15,CUST0116,Ishaan Reddy,Female,51,Central,Raipur,Electronics,Laptop,1,7236.57,25,5427.43,Net Banking,0.0,6,4,No
+ORD00949,2025-06-15,CUST0254,Karan Reddy,Male,30,North,Lucknow,Electronics,Smartwatch,2,7915.76,20,12665.22,Net Banking,0.0,1,3,No
+ORD00624,2025-06-17,CUST0298,Zoya Sharma,Female,47,Central,Raipur,Toys,Building Blocks,3,1856.74,10,5013.2,Credit Card,0.0,10,5,No
+ORD00674,2025-06-20,CUST0284,Aarav Iyer,Female,18,South,Bengaluru,Clothing,T-Shirt,2,2705.69,5,5140.81,Debit Card,0.0,5,5,Yes
+ORD00854,2025-06-20,CUST0275,Isha Das,Male,37,East,Patna,Toys,Building Blocks,5,905.63,20,3622.52,Credit Card,0.0,7,5,No
+ORD00282,2025-06-21,CUST0059,Zoya Patel,Male,20,North,Chandigarh,Beauty,Lipstick,5,619.7,0,3098.5,UPI,0.0,9,4,No
+ORD00518,2025-06-23,CUST0204,Neha Nair,Female,38,South,Hyderabad,Electronics,Smartphone,1,17037.59,15,14481.95,Debit Card,0.0,6,4,No
+ORD00115,2025-06-24,CUST0397,Aditya Patel,Other,32,South,Chennai,Toys,Puzzle Set,5,1345.7,15,5719.22,UPI,0.0,4,4,No
+ORD00594,2025-06-25,CUST0177,Arjun Gupta,Male,19,East,Kolkata,Grocery,Tea Pack,5,288.67,20,1154.68,Debit Card,0.0,2,4,No
+ORD00707,2025-06-26,CUST0012,Ishaan Patel,Male,48,South,Chennai,Sports,Cricket Bat,3,447.63,0,1342.89,Debit Card,0.0,7,4,No
+ORD00364,2025-06-28,CUST0029,Ananya Das,Male,64,West,Pune,Clothing,T-Shirt,3,756.46,10,2042.44,Debit Card,0.0,3,3,No
